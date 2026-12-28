@@ -1,0 +1,2055 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
+<xbel version="1.0">
+<!--- highestId :683: for Floccus bookmark sync browser extension -->
+
+<folder id="1">
+  <title>Backlog</title>
+  <folder id="6">
+    <title>Archived</title>
+    <bookmark href="https://www.bing.com/search?q=Pietro+Airaghi&amp;cvid=8d3a33849b3f46d88b854375572914f7&amp;aqs=edge..69i57j0j69i11004.1033j0j1&amp;pglt=43&amp;FORM=ANNAB1&amp;PC=U531" id="44">
+      <title>[Personal]Pietro Airaghi - Cerca</title>
+    </bookmark>
+    <bookmark href="https://www.swissmedical.net/fr/annuaire-medecins/cikes-alec" id="45">
+      <title>[Personal]Dr méd. Alec Cikes | Swiss Medical Network</title>
+    </bookmark>
+    <folder id="46">
+      <title>Domotic</title>
+      <bookmark href="https://ch.elv.com/homematic-ip-set-mit-ap-5x-stellantrieb-4x-wandthermostat-1x-fussbodenheizungscontroller-253789?utm_source=google&amp;utm_medium=cpc&amp;utm_campaign=perfmax_shopping_ch&amp;refid=Gads&amp;Gads_PerfMax_Shopping&amp;gad_source=1&amp;gclid=Cj0KCQiA4NWrBhD-ARIsAFCKwWvXdg1YmUvtMw1Q4G0EebFozokYCSFpXC2rqbsy6eaPPk14iT1zzGcaApIXEALw_wcB" id="139">
+        <title>Homematic IP Set mit AP, 5x Stellantrieb, 4x Wandthermostat, 1x Fussbodenheizungscontroller | Bausätze | ELV Elektronik</title>
+      </bookmark>
+      <bookmark href="https://www.netatmo.com/" id="140">
+        <title>Netatmo: same home, just smarter</title>
+      </bookmark>
+    </folder>
+    <bookmark href="https://vivereover.it/senior-residence/over-senior-residence-sanremo/" id="47">
+      <title>Senior living Over Sanremo | Appartamenti per anziani al mare</title>
+    </bookmark>
+    <bookmark href="https://www.guidingtech.com/how-to-disable-youtube-shorts/" id="48">
+      <title>How to Disable YouTube Shorts: 8 Best Ways - Guiding Tech</title>
+    </bookmark>
+  </folder>
+  <bookmark href="https://microsoftalumconnect.com/feed" id="7">
+    <title>Feed | Microsoft AlumConnect</title>
+  </bookmark>
+  <bookmark href="https://viarengo.com/#services" id="8">
+    <title>Agile Marketing with Vittorio Viarengo</title>
+  </bookmark>
+  <bookmark href="https://www.moxieinstitute.com/communication-skills/coaching/" id="9">
+    <title>Get a Communication Skills Coach | Expert 1:1 Coaching</title>
+  </bookmark>
+  <bookmark href="https://www.managementcommunication.ch/services/leadership-and-executive-coaching" id="10">
+    <title>We provide services in Leadership and Executive Coaching</title>
+  </bookmark>
+  <bookmark href="https://www.talltrees.ch/leadership-coaching/" id="11">
+    <title>Leadership Coaching Switzerland | Communication Competence Coaching |</title>
+  </bookmark>
+  <bookmark href="https://accentadvisor.com/faq/" id="12">
+    <title>FAQ’s - Accent Advisor</title>
+  </bookmark>
+  <bookmark href="https://education.minecraft.net/en-us/resources/science" id="13">
+    <title>Minecraft Science Kit | Minecraft Education</title>
+  </bookmark>
+</folder>
+<folder id="2">
+  <title>Tools</title>
+  <bookmark href="https://www.perplexity.ai/" id="14">
+    <title>Perplexity</title>
+  </bookmark>
+  <bookmark href="https://loop.cloud.microsoft/p/eyJ3Ijp7InUiOiJodHRwczovL2hvbWUubWljcm9zb2Z0cGVyc29uYWxjb250ZW50LmNvbS8%2FbmF2PWN6MGxNa1ltWkQxaUlWZHdTazlCVkZaQmEwVkRaM2hPZEhKTVRHbElaMlJYWlZWdFVuVm1MVTVFZFZkUGVYVnNka3RET1ROcGJHOVpRamh5U1VKUlNqVk1XR0ZLTUdwYWIwa21aajB3TVVGT1QxZFNRVWhIVERKTlJUSkpUbHBFUWtOTFMwVkVSMHRLTjFWU1VUZGFKbU05Sm1ac2RXbGtQVEUlM0QiLCJyIjpmYWxzZX0sInAiOnsidSI6Imh0dHBzOi8vaG9tZS5taWNyb3NvZnRwZXJzb25hbGNvbnRlbnQuY29tLzpmbDovci9jb250ZW50c3RvcmFnZS9DU1BfMDE0ZTkyNWEtNDAzNS00MDkwLWEwYzQtZGI2YjJjYjg4NzgxL0RvY3VtZW50JTIwTGlicmFyeS9Mb29wQXBwRGF0YS9VbnRpdGxlZC5sb29wP2Q9d2M4MWU2OTNhMWI2YzQ5NTE5MTY5ZmI4YTkyMmU4NzNlJmNzZj0xJndlYj0xJm5hdj1jejBsTWtaamIyNTBaVzUwYzNSdmNtRm5aU1V5UmtOVFVGOHdNVFJsT1RJMVlTMDBNRE0xTFRRd09UQXRZVEJqTkMxa1lqWmlNbU5pT0RnM09ERW1aRDFpSVZkd1NrOUJWRlpCYTBWRFozaE9kSEpNVEdsSVoyUlhaVlZ0VW5WbUxVNUVkVmRQZVhWc2RrdERPVE5wYkc5WlFqaHlTVUpSU2pWTVdHRktNR3BhYjBrbVpqMHdNVUZPVDFkU1FVSXlUa1ZRVFZFelFUTkxSa1ZhUXpKUU0xSkxTa00xUWxvMkptTTlKVEpHSm1ac2RXbGtQVEVtWVQxTWIyOXdRWEJ3Sm5BOUpUUXdabXgxYVdSNEpUSkdiRzl2Y0Mxd1lXZGxMV052Ym5SaGFXNWxjaVo0UFNVM1FpVXlNbmNsTWpJbE0wRWxNakpVTUZKVVZVaDRiMkl5TVd4TWJURndXVE5LZG1NeU9XMWtTRUpzWTI1T2RtSnRSbk5aTWpsMVpFZFdkV1JETldwaU1qRTRXV2xHV0dORmNGQlJWbEpYVVZkMFJsRXlaRFJVYmxKNVZFVjRjRk5IWkd0V01sWldZbFpLTVZwcE1VOVNTRlpZVkROc01XSklXa3hSZW10NllWZDRkbGRWU1RSamEyeERWVlZ2TVZSR2FHaFRha0p4VjIwNVNtWkVRWGhSVlRWUVZqRktRbE5GWkUxTmF6RkdUV3RzVDFkclVrTlJNSFJNVWxWU1NGTXdiek5XVmtwU1RqRnZKVE5FSlRJeUpUSkRKVEl5YVNVeU1pVXpRU1V5TWpjMlpURTVZakV6TFRrd04yVXROR1l3TkMwNVpqVXlMV0V3TURFMVl6WXdOalUxWlNVeU1pVTNSQSUzRCUzRCIsInIiOmZhbHNlfSwiaSI6eyJpIjoiNzZlMTliMTMtOTA3ZS00ZjA0LTlmNTItYTAwMTVjNjA2NTVlIn19" id="15">
+    <title>Planner</title>
+  </bookmark>
+  <bookmark href="https://www.google.com/collections" id="16">
+    <title>Favorite pages</title>
+  </bookmark>
+  <bookmark href="https://picsart.com/" id="17">
+    <title>Picsart: The AI Creative Platform</title>
+  </bookmark>
+  <bookmark href="https://gemini.google.com/app" id="18">
+    <title>Google Gemini</title>
+  </bookmark>
+</folder>
+<folder id="3">
+  <title>KB-Domains</title>
+  <folder id="19">
+    <title>[Archived]</title>
+  </folder>
+  <folder id="20">
+    <title>Industry</title>
+    <folder id="49">
+      <title>Commodities</title>
+      <bookmark href="https://www.reuters.com/article/idUSTRE79R4S2/" id="141">
+        <title>Corrected: Commodity Traders: The trillion dollar club | Reuters</title>
+      </bookmark>
+      <bookmark href="https://www.storydoc.com/ff838dce887703ad296c89adc7b5e84e/dbf34ea7-fa47-4e85-91ab-59ba7624f806/6511489bb2ee80000be43729" id="142">
+        <title>Strategy Presentation</title>
+      </bookmark>
+    </folder>
+    <folder id="50">
+      <title>Consulting-Advisory</title>
+      <bookmark href="https://www.gellify.com/it/" id="143">
+        <title>Gellify | Gellify</title>
+      </bookmark>
+      <bookmark href="https://www.i-scoop.eu/" id="144">
+        <title>i-SCOOP | Digital business and transformation hub</title>
+      </bookmark>
+      <bookmark href="https://www.smarterchains.com/" id="145">
+        <title>This is where Industry 4.0 happens | SmarterChains</title>
+      </bookmark>
+    </folder>
+    <folder id="51">
+      <title>Manufacturing-Engineering</title>
+      <bookmark href="https://open-manufacturing.org/" id="146">
+        <title>A global alliance solving critical manufacturing challenges - Open Manufacturing Platform</title>
+      </bookmark>
+      <bookmark href="https://www.microsoft.com/en-us/industry/blog/manufacturing-and-mobility/mobility/2024/01/09/accelerate-automotive-transformation-with-new-solutions-from-microsoft/" id="147">
+        <title>Accelerate automotive transformation with new solutions from Microsoft - Microsoft Industry Blogs</title>
+      </bookmark>
+      <bookmark href="https://go.adlinktech.com/GQ-Ready-for-Deployment-EOS-i-AI-Machine-Vision-System_LP.html?utm_source=automation-com&amp;utm_medium=referral&amp;utm_campaign=" id="148">
+        <title>ADLINK</title>
+      </bookmark>
+      <bookmark href="https://www.atomiton.com/platforms" id="149">
+        <title>Atomiton Website | Platforms Page</title>
+      </bookmark>
+      <bookmark href="https://www.automation.com/" id="150">
+        <title>Automation.com - News &amp; Resources for Industrial Automation</title>
+      </bookmark>
+      <bookmark href="https://developer.nvidia.com/embedded-computing" id="151">
+        <title>Autonomous Machines | NVIDIA Developer</title>
+      </bookmark>
+      <bookmark href="https://opcconnect.opcfoundation.org/2023/03/building-the-industrial-metaverse-with-open-interoperability-standards/" id="152">
+        <title>Building the Industrial Metaverse with Open Interoperability Standards – OPC Connect</title>
+      </bookmark>
+      <bookmark href="https://www.cesmii.org/" id="153">
+        <title>CESMII</title>
+      </bookmark>
+      <bookmark href="https://www.cpplusworld.com/" id="154">
+        <title>CP Plus: Advanced Security &amp; Surveillance Solutions</title>
+      </bookmark>
+      <bookmark href="https://www.softwareag.cloud/site/product/cumulocity-iot.html#/" id="155">
+        <title>Cumulocity IoT</title>
+      </bookmark>
+      <bookmark href="https://www.bentley.com/en/products/product-line/digital-twins/itwin" id="327">
+        <title>Digital Twin Technology Software | iTwin | Bentley Systems</title>
+      </bookmark>
+      <bookmark href="https://www.dozuki.com/" id="328">
+        <title>Dozuki | Manufacturing Connected Worker Platform</title>
+      </bookmark>
+      <bookmark href="https://iot.eclipse.org/" id="329">
+        <title>Eclipse IoT - Leading open source community for IoT innovation</title>
+      </bookmark>
+      <bookmark href="https://projects.eclipse.org/projects/dt.esmf" id="330">
+        <title>Eclipse Semantic Modeling Framework (ESMF) | projects.eclipse.org</title>
+      </bookmark>
+      <bookmark href="https://www.w3.org/press-releases/2023/enhanced-web-of-things-connects-diverse-iot-ecosystems/" id="331">
+        <title>Enhanced Web of Things connects diverse IoT ecosystems | 2023 | Press releases | W3C</title>
+      </bookmark>
+      <bookmark href="https://github.com/digitaltwinconsortium/ManufacturingOntologies" id="332">
+        <title>GitHub - digitaltwinconsortium/ManufacturingOntologies: A reference solution for leveraging manufacturing ontologies.</title>
+      </bookmark>
+      <bookmark href="https://github.com/digitaltwinconsortium/ManufacturingOntologies#enabling-automatic-asset-onboarding-with-azure-openai-service" id="333">
+        <title>GitHub - digitaltwinconsortium/ManufacturingOntologies: A reference solution for leveraging manufacturing ontologies.</title>
+      </bookmark>
+      <bookmark href="https://github.com/factory-x/essential-industrial-automation-links" id="334">
+        <title>GitHub - factory-x/essential-industrial-automation-links: Essential Industrial Automation Links</title>
+      </bookmark>
+      <bookmark href="https://github.com/OPCFoundation/UA-CloudMetaverse" id="335">
+        <title>GitHub - OPCFoundation/UA-CloudMetaverse: OPC UA Metaverse reference implementation leveraging Unity</title>
+      </bookmark>
+      <bookmark href="https://github.com/project-akri/akri" id="336">
+        <title>GitHub - project-akri/akri: A Kubernetes Resource Interface for the Edge</title>
+      </bookmark>
+      <bookmark href="https://en.wikipedia.org/wiki/Highway_Addressable_Remote_Transducer_Protocol" id="424">
+        <title>Highway Addressable Remote Transducer Protocol - Wikipedia</title>
+      </bookmark>
+      <bookmark href="https://openindustry4.com/" id="425">
+        <title>Home</title>
+      </bookmark>
+      <bookmark href="https://www.digitaltwinconsortium.org/" id="426">
+        <title>Home - Digital Twin Consortium</title>
+      </bookmark>
+      <bookmark href="https://www.iiconsortium.org/" id="427">
+        <title>Home - Industry IoT Consortium</title>
+      </bookmark>
+      <bookmark href="https://litmus.io/" id="428">
+        <title>Home - Litmus</title>
+      </bookmark>
+      <bookmark href="https://mesa.org/" id="429">
+        <title>Home - Manufacturing Enterprise Solutions Association | MESA International</title>
+      </bookmark>
+      <bookmark href="https://www.open-scs.org/" id="430">
+        <title>Home - OPEN SCS</title>
+      </bookmark>
+      <bookmark href="https://opcfoundation.org/" id="431">
+        <title>Home Page - OPC Foundation</title>
+      </bookmark>
+      <bookmark href="https://www.unified-automation.com/index.html" id="432">
+        <title>Home - Unified Automation</title>
+      </bookmark>
+      <bookmark href="https://immerse.io/" id="433">
+        <title>Immerse - VR Training Software for Enterprise - Create, Scale and Measure VR Learning &amp; Training</title>
+      </bookmark>
+      <bookmark href="https://www.linkedin.com/pulse/industrial-ai-25-use-cases-sustainable-business-outcomes-colin-masson-pwg5c%3FtrackingId=qsDVYE%252Fn2KDu4dVtBe2g%252BQ%253D%253D/?trackingId=qsDVYE%2Fn2KDu4dVtBe2g%2BQ%3D%3D" id="457">
+        <title>Industrial AI: 25 Use Cases for Sustainable Business Outcomes | LinkedIn</title>
+      </bookmark>
+      <bookmark href="https://www.honeywellforge.ai/us/en/industries/industrial" id="458">
+        <title>Industrial Software for Digital Transformation | Honeywell Forge</title>
+      </bookmark>
+      <bookmark href="https://www.isa.org/" id="459">
+        <title>International Society of Automation (ISA)</title>
+      </bookmark>
+      <bookmark href="https://kubeedge.io/en/" id="460">
+        <title>KubeEdge</title>
+      </bookmark>
+      <bookmark href="https://taqtile.com/" id="461">
+        <title>Manifest® AR-enabled work instruction and remote assistance</title>
+      </bookmark>
+      <bookmark href="https://www.manufacturingtechnologytoday.com/" id="462">
+        <title>Manufacturing Technology Today</title>
+      </bookmark>
+      <bookmark href="https://mesa.org/topics-resources/mesa-model/" id="463">
+        <title>MESA Model - Manufacturing Enterprise Solutions Association | MESA International</title>
+      </bookmark>
+      <bookmark href="https://www.microsoft.com/en-us/industry/manufacturing/microsoft-cloud-for-manufacturing" id="464">
+        <title>Microsoft Cloud for Manufacturing | Microsoft</title>
+      </bookmark>
+      <bookmark href="https://www.namur.net/en/index.html" id="465">
+        <title>NAMUR – User Association of Automation Technology in Process Industries</title>
+      </bookmark>
+      <bookmark href="https://nats.io/" id="466">
+        <title>NATS.io – Cloud Native, Open Source, High-performance Messaging</title>
+      </bookmark>
+      <bookmark href="https://microsoft.sharepoint.com/teams/OmegaProgram" id="477">
+        <title>Omega Digital Transformers Hub - Home</title>
+      </bookmark>
+      <bookmark href="https://inductiveautomation.com/ignition/" id="478">
+        <title>One Industrial Platform for SCADA, IIoT, MES, and More | Ignition</title>
+      </bookmark>
+      <bookmark href="https://github.com/OPCFoundation" id="479">
+        <title>OPC Foundation · GitHub</title>
+      </bookmark>
+      <bookmark href="https://info.softwaretoolbox.com/opc-protocol-conversion-solutions?utm_campaign=Automation.com%202022&amp;utm_source=email&amp;utm_content=ACOM-Factory-Automation-08252022" id="480">
+        <title>OPC Protocol Conversion - DA UA A&amp;E A&amp;C AE AC MQTT Database Modbus</title>
+      </bookmark>
+      <bookmark href="https://omigroup.org/" id="481">
+        <title>Open Metaverse Interoperability Group - omigroup</title>
+      </bookmark>
+      <bookmark href="https://www.opengroup.org/forum/open-process-automation-forum" id="482">
+        <title>Open Process Automation™ Forum | The Open Group Website</title>
+      </bookmark>
+      <bookmark href="https://www.omac.org/packaging-work-group" id="483">
+        <title>Packaging Work Group</title>
+      </bookmark>
+      <bookmark href="https://www.plcopen.org/" id="484">
+        <title>PLCopen | for efficiency in automation</title>
+      </bookmark>
+      <bookmark href="https://www.poka.io/" id="485">
+        <title>Poka</title>
+      </bookmark>
+      <bookmark href="https://www.linkedin.com/feed/update/urn:li:activity:7130863891152031744/" id="486">
+        <title>Post | Feed | LinkedIn</title>
+      </bookmark>
+      <bookmark href="https://www.scandit.com/" id="508">
+        <title>Scandit: Smart Data Capture and Barcode Scanning Software</title>
+      </bookmark>
+      <bookmark href="https://sightcall.com/de/" id="509">
+        <title>SightCall | Ortsunabhängig sehen und anleiten</title>
+      </bookmark>
+      <bookmark href="https://techcommunity.microsoft.com/t5/azure-data-explorer-blog/storing-opc-ua-information-models-in-azure-data-explorer/ba-p/4026776" id="510">
+        <title>Storing OPC UA Information Models in Azure Data Explorer - Microsoft Community Hub</title>
+      </bookmark>
+      <bookmark href="https://docs.google.com/presentation/d/1cg3AR4ZNTqGfsZ3A-1rG849bRH5tY7DfFidTkf_CEAg/edit#slide=id.g5a676a89e4_0_0" id="511">
+        <title>Tulip Overview for Philip Morris - Google Slides</title>
+      </bookmark>
+      <bookmark href="https://universalautomation.org/" id="512">
+        <title>UniversalAutomation.Org - Unlock your automation !</title>
+      </bookmark>
+      <bookmark href="http://openhybrid.org/what-is-open-hybrid.html" id="513">
+        <title>What is Open Hybrid?</title>
+      </bookmark>
+      <bookmark href="https://www.windriver.com/" id="514">
+        <title>Wind River Software | Safe, Secure, Reliable</title>
+      </bookmark>
+      <bookmark href="https://www.xmreality.com/" id="515">
+        <title>XMReality - Visual Assistance designed for your Enterprise</title>
+      </bookmark>
+    </folder>
+    <folder id="52">
+      <title>Procurement</title>
+    </folder>
+    <folder id="53">
+      <title>Quality</title>
+    </folder>
+    <folder id="54">
+      <title>SupplyChain</title>
+    </folder>
+  </folder>
+  <folder id="21">
+    <title>IT</title>
+    <folder id="55">
+      <title>Cloud-Edge-Foundations</title>
+      <bookmark href="https://www.cncf.io/" id="156">
+        <title>Cloud Native Computing Foundation</title>
+      </bookmark>
+      <bookmark href="https://www.eclipse.org/" id="157">
+        <title>The Community for Open Innovation and Collaboration | The Eclipse Foundation</title>
+      </bookmark>
+    </folder>
+    <folder id="56">
+      <title>Cybersecurity</title>
+      <bookmark href="https://attack.mitre.org/" id="158">
+        <title>MITRE ATT&amp;CK®</title>
+      </bookmark>
+    </folder>
+    <folder id="57">
+      <title>Data-Analytics</title>
+      <bookmark href="https://datahubproject.io/" id="159">
+        <title>A Metadata Platform for the Modern Data Stack | DataHub</title>
+      </bookmark>
+      <bookmark href="https://cloudevents.io/" id="160">
+        <title>CloudEvents |</title>
+      </bookmark>
+      <bookmark href="https://martinfowler.com/articles/data-mesh-principles.html" id="161">
+        <title>Data Mesh Principles and Logical Architecture</title>
+      </bookmark>
+      <bookmark href="https://engineering.linkedin.com/blog/2019/data-hub" id="162">
+        <title>DataHub: A generalized metadata search &amp; discovery tool | LinkedIn Engineering</title>
+      </bookmark>
+      <bookmark href="https://profisee.com/" id="163">
+        <title>Easy, Accurate &amp; Scalable Master Data Management Platform - Enterprise Master Data Management • Profisee</title>
+      </bookmark>
+      <bookmark href="https://en.wikipedia.org/wiki/Factorial_experiment" id="164">
+        <title>Factorial experiment - Wikipedia</title>
+      </bookmark>
+      <bookmark href="https://martinfowler.com/articles/data-monolith-to-mesh.html" id="165">
+        <title>How to Move Beyond a Monolithic Data Lake to a Distributed Data Mesh</title>
+      </bookmark>
+      <bookmark href="https://www.optaplanner.org/" id="166">
+        <title>OptaPlanner - Constraint satisfaction solver (Java™, Open Source)</title>
+      </bookmark>
+      <bookmark href="https://registry.opendata.aws/" id="167">
+        <title>Registry of Open Data on AWS</title>
+      </bookmark>
+      <bookmark href="https://en.wikipedia.org/wiki/Taguchi_methods" id="168">
+        <title>Taguchi methods - Wikipedia</title>
+      </bookmark>
+      <bookmark href="https://metaphor.io/blog/the-modern-metadata-platform" id="337">
+        <title>The Modern Metadata Platform: What, Why, and How?</title>
+      </bookmark>
+      <bookmark href="https://blogs.sas.com/content/subconsciousmusings/2020/12/09/machine-learning-algorithm-use/" id="338">
+        <title>Which machine learning algorithm should I use? - The SAS Data Science Blog</title>
+      </bookmark>
+    </folder>
+    <folder id="58">
+      <title>Engineering</title>
+      <bookmark href="https://alyvix.com/" id="169">
+        <title>Alyvix Home | Alyvix</title>
+      </bookmark>
+      <bookmark href="https://github.com/tomski/BoilingFrogs/blob/improved-visual-design/GCHQ_Boiling_Frogs.pdf" id="170">
+        <title>BoilingFrogs/GCHQ_Boiling_Frogs.pdf at improved-visual-design · tomski/BoilingFrogs · GitHub</title>
+      </bookmark>
+      <bookmark href="https://www.cloudquery.io/" id="171">
+        <title>CloudQuery | The open-source cloud asset inventory powered by SQL</title>
+      </bookmark>
+      <bookmark href="https://developers.redhat.com/blog/2019/03/12/distributed-microservices-architecture-enterprise-integration-istio-and-managed-api-gateways#" id="172">
+        <title>Distributed microservices architecture: Istio, managed API gateways and, enterprise integration | Red Hat Developer</title>
+      </bookmark>
+      <bookmark href="https://nordicapis.com/ebooks/" id="173">
+        <title>ebooks Archive | Nordic APIs</title>
+      </bookmark>
+      <bookmark href="https://blog.softwaretoolbox.com/rapid-interop-between-opc-ua-mqtt-sparkplug-b?utm_campaign=Automation.com%202022&amp;utm_source=email&amp;utm_content=ACOM-Factory-Automation-07262022" id="174">
+        <title>Enabling Rapid Interoperability Between OPC UA &amp; MQTT Sparkplug B</title>
+      </bookmark>
+      <bookmark href="https://github.com/danluu/post-mortems" id="175">
+        <title>GitHub - danluu/post-mortems: A collection of postmortems. Sorry for the delay in merging PRs!</title>
+      </bookmark>
+      <bookmark href="https://github.com/opendiffy/diffy" id="176">
+        <title>GitHub - opendiffy/diffy</title>
+      </bookmark>
+      <bookmark href="https://github.com/TeamTopologies/Team-Shape-Templates" id="177">
+        <title>GitHub - TeamTopologies/Team-Shape-Templates: Templates for popular drawing and diagramming tools to represent the team types and team interaction modes in Team Topologies</title>
+      </bookmark>
+      <bookmark href="https://www.gremlin.com/" id="178">
+        <title>Gremlin: Proactively improve reliability</title>
+      </bookmark>
+      <bookmark href="https://documentation.divio.com/introduction/" id="339">
+        <title>Introduction - Documentation System</title>
+      </bookmark>
+      <bookmark href="https://www.lagomframework.com/" id="340">
+        <title>Lagom - Microservices Framework</title>
+      </bookmark>
+      <bookmark href="https://letsencrypt.org/" id="341">
+        <title>Let&apos;s Encrypt</title>
+      </bookmark>
+      <bookmark href="https://www.allankelly.net/static/presentations/EuroPLoP2005/ConwaysLawFocusGroup.pdf" id="342">
+        <title>Microsoft Word - Web version Conways Law focus group write up.doc</title>
+      </bookmark>
+      <bookmark href="https://www.gocd.org/" id="343">
+        <title>Open Source Continuous Delivery and Release Automation Server | GoCD</title>
+      </bookmark>
+      <bookmark href="https://opentelemetry.io/" id="344">
+        <title>OpenTelemetry</title>
+      </bookmark>
+      <bookmark href="https://www.gartner.com/document/4016811?ref=onboardPeerBasedRecosEmail" id="345">
+        <title>Organize for Agility With Team Topologies</title>
+      </bookmark>
+      <bookmark href="https://mui.com/store/?utm_source=docs&amp;utm_medium=referral&amp;utm_campaign=home-store" id="346">
+        <title>React themes &amp; templates | MUI Store</title>
+      </bookmark>
+      <bookmark href="https://opentelemetry.io/docs/concepts/signals/" id="347">
+        <title>Signals | OpenTelemetry</title>
+      </bookmark>
+      <bookmark href="https://codescene.com/" id="348">
+        <title>Software Engineering Intelligence - CodeScene</title>
+      </bookmark>
+      <bookmark href="https://www.upguard.com/" id="434">
+        <title>Third-Party Risk and Attack Surface Management Software | UpGuard</title>
+      </bookmark>
+      <bookmark href="https://www.gartner.com/document/4016811?ref=onboardPeerBasedRecosEmail" id="435">
+        <title>Gartner - Organize for Agility With Team Topologies</title>
+      </bookmark>
+    </folder>
+    <folder id="59">
+      <title>Enterprise-Architecture</title>
+      <bookmark href="https://www.linkedin.com/pulse/plm-interoperability-when-archimate-meets-isa-95-standard-figay/" id="179">
+        <title>(4) PLM Interoperability: when ArchiMate meets ISA-95 manufacturing standard | LinkedIn</title>
+      </bookmark>
+      <bookmark href="https://qiyuqi.gitbooks.io/nistir8107/content/English/ManufacturingStandardsLandscape.html" id="180">
+        <title>3. Manufacturing Standards Landscape · NISTIR8107</title>
+      </bookmark>
+      <bookmark href="https://sharkfinesse.com/business-case-software" id="181">
+        <title>Business Case Software | Shark Finesse Ltd</title>
+      </bookmark>
+      <bookmark href="https://www.ardoq.com/customers" id="182">
+        <title>Customer Stories | Ardoq</title>
+      </bookmark>
+      <bookmark href="https://www.domainlanguage.com/ddd/" id="183">
+        <title>DDD Resources - Domain Language</title>
+      </bookmark>
+      <bookmark href="https://www.leanix.net/en/" id="184">
+        <title>Enterprise Architecture, SaaS and Value Stream Management | LeanIX</title>
+      </bookmark>
+      <bookmark href="https://www.businessinsider.com/googles-ranking-system-okr-2014-1?IR=T" id="185">
+        <title>Google&apos;s Ranking System, OKR</title>
+      </bookmark>
+      <bookmark href="https://learnwardleymapping.com/" id="186">
+        <title>Learn Wardley Mapping</title>
+      </bookmark>
+      <bookmark href="https://c4model.com/" id="187">
+        <title>The C4 model for visualising software architecture</title>
+      </bookmark>
+      <bookmark href="https://www.wardleymaps.com/help-your-team-with-evolution" id="188">
+        <title>Use Evolution to help your team | Wardley Maps</title>
+      </bookmark>
+      <bookmark href="https://managementconsulted.com/what-is-mece/" id="349">
+        <title>What is MECE? | Consulting Principles | Management Consulted</title>
+      </bookmark>
+    </folder>
+    <folder id="60">
+      <title>Microsoft</title>
+      <bookmark href="https://github.com/helderpinto/AzureOptimizationEngine" id="189">
+        <title>GitHub - helderpinto/AzureOptimizationEngine: The Azure Optimization Engine is an extensible solution designed to generate optimization recommendations for your Azure environment. See it like a fully customizable Azure Advisor.</title>
+      </bookmark>
+      <bookmark href="https://www.microsoft.com/insidetrack/blog/modernizing-enterprise-integration-services-at-microsoft-with-microsoft-azure/" id="190">
+        <title>Modernizing enterprise integration services at Microsoft with Microsoft Azure - Inside Track Blog</title>
+      </bookmark>
+    </folder>
+    <folder id="61">
+      <title>AI</title>
+    </folder>
+  </folder>
+  <folder id="22">
+    <title>Leadership</title>
+    <bookmark href="https://gds.blog.gov.uk/2012/12/12/a-day-in-the-life-of-a-delivery-manager/" id="62">
+      <title>A day in the life of a delivery manager - Government Digital Service</title>
+    </bookmark>
+    <bookmark href="https://corporateentrepreneurship.it/" id="63">
+      <title>Corporate Entrepreneurship 2020 - Video Challenge - XT-Corporate Entrepreneurship</title>
+    </bookmark>
+    <bookmark href="https://www.gov.uk/guidance/delivery-manager" id="64">
+      <title>Delivery manager - GOV.UK</title>
+    </bookmark>
+    <bookmark href="https://www.imd.org/centers/dbt/digital-business-transformation/key-performance-indicators/" id="65">
+      <title>Digital Transformation Center: Digital Transformation Key Performance Indicators</title>
+    </bookmark>
+    <bookmark href="https://edco.global/" id="66">
+      <title>Event Canvas Training and Consulting |Event Design Collective</title>
+    </bookmark>
+    <bookmark href="https://www.mckinsey.com/business-functions/mckinsey-digital/our-insights/the-platform-play-how-to-operate-like-a-tech-company" id="67">
+      <title>The platform play: How to operate like a tech company | McKinsey</title>
+    </bookmark>
+    <bookmark href="https://www.youtube.com/channel/UCuFm4ARxn306lX_OWMnz0-w" id="68">
+      <title>Verbal to Visual - YouTube</title>
+    </bookmark>
+    <bookmark href="https://www.youtube.com/watch?v=rFMg1Oho48o" id="69">
+      <title>Vittorio explains OIDC in VR - YouTube</title>
+    </bookmark>
+    <bookmark href="https://www.mckinsey.com/business-functions/mckinsey-digital/our-insights/the-platform-play-how-to-operate-like-a-tech-company" id="70">
+      <title>McKinsey - The platform play: How to operate like a tech company</title>
+    </bookmark>
+  </folder>
+  <folder id="23">
+    <title>Learning</title>
+    <folder id="71">
+      <title>Training</title>
+      <bookmark href="https://www.speakmoreclearly.com/american-accent-online-course-new/?gclid=CjwKCAjwoduRBhA4EiwACL5RP6kkEAIrt3ybFjVEmqdDCYCQQOpYubAzfQkS0BFChGoLkhhLyUYV4xoCQSMQAvD_BwE" id="191">
+        <title>American Accent Online Course - speakmoreclearly.com</title>
+      </bookmark>
+      <bookmark href="https://explore.skillbuilder.aws/learn/course/external/view/elearning/134/aws-cloud-practitioner-essentials" id="192">
+        <title>AWS Skill Builder</title>
+      </bookmark>
+      <bookmark href="https://www.edx.org/" id="193">
+        <title>edX | Free Online Courses by Harvard, MIT, &amp; more | edX</title>
+      </bookmark>
+      <bookmark href="https://training.mulesoft.com/course/getting-started-mule4" id="194">
+        <title>Getting Started with Anypoint Platform (Mule 4) course | MuleSoft Training</title>
+      </bookmark>
+      <bookmark href="https://online.insead.edu/class/lci-oep-2021-october/" id="195">
+        <title>Leadership Communication with Impact - 2021 October</title>
+      </bookmark>
+      <bookmark href="https://www.udacity.com/" id="196">
+        <title>Learn the Latest Tech Skills; Advance Your Career | Udacity</title>
+      </bookmark>
+      <bookmark href="https://developers.google.com/machine-learning/crash-course/" id="197">
+        <title>Machine Learning Crash Course  |  Google Developers</title>
+      </bookmark>
+      <bookmark href="https://mydevelopmentspace.com/pla/initial" id="198">
+        <title>My Development Space</title>
+      </bookmark>
+      <bookmark href="https://app.peergrade.io/student/courses/70e14d9a-571a-4e07-aab5-307751056530" id="199">
+        <title>Peergrade</title>
+      </bookmark>
+      <bookmark href="https://www.coursera.org/learn/process-mining/home/welcome" id="200">
+        <title>Process Mining: Data science in Action - Home | Coursera</title>
+      </bookmark>
+      <bookmark href="https://scaledagile.com/training/safe-for-architects/" id="350">
+        <title>SAFe for Architects Course | Agile Release Trains | Scaled Agile</title>
+      </bookmark>
+      <bookmark href="https://online.stanford.edu/explore?type=All&amp;topics%5B1043%5D=1043&amp;topics%5B1050%5D=1050&amp;topics%5B1048%5D=1048&amp;topics%5B1072%5D=1072&amp;topics%5B1045%5D=1045&amp;topics%5B1042%5D=1042&amp;topics%5B1046%5D=1046&amp;topics%5B1044%5D=1044&amp;topics%5B1055%5D=1055&amp;topics%5B1071%5D=1071&amp;free_or_paid%5Bfree%5D=free&amp;filter%5B0%5D=free_or_paid%3Afree&amp;filter%5B1%5D=topic%3A1042&amp;filter%5B2%5D=topic%3A1043&amp;filter%5B3%5D=topic%3A1045&amp;filter%5B4%5D=topic%3A1046&amp;items_per_page=12&amp;keywords=" id="351">
+        <title>Explore | Stanford Online</title>
+      </bookmark>
+    </folder>
+  </folder>
+  <folder id="24">
+    <title>Research</title>
+    <bookmark href="https://singularityhub.com/2018/08/12/a-student-took-down-one-of-quantum-computings-top-applications-now-what/#sm.00036cb881ek9e7wq9u1enr5lbpja" id="72">
+      <title>A Student Took Down One of Quantum Computing&apos;s Top Applications—Now What?</title>
+    </bookmark>
+    <bookmark href="https://www.sri.com/blog/" id="73">
+      <title>Blog - SRI International</title>
+    </bookmark>
+    <bookmark href="https://ai.googleblog.com/2018/05/the-question-of-quantum-supremacy.html" id="74">
+      <title>Google AI Blog: The Question of Quantum Supremacy</title>
+    </bookmark>
+    <bookmark href="https://spectrum.ieee.org/" id="75">
+      <title>IEEE Spectrum</title>
+    </bookmark>
+    <bookmark href="https://atos.net/en/blog/looking-quantum-hood-hardware-oriented-quantum-software-engineering-matters" id="76">
+      <title>Looking under the quantum hood: Why hardware-oriented quantum software engineering matters - Atos</title>
+    </bookmark>
+    <bookmark href="https://www.microsoft.com/en-us/research/" id="77">
+      <title>Microsoft Research – Emerging Technology, Computer, and Software Research</title>
+    </bookmark>
+    <bookmark href="https://paperswelove.org/" id="78">
+      <title>Papers We Love</title>
+    </bookmark>
+    <bookmark href="https://github.com/papers-we-love" id="79">
+      <title>Papers We Love · GitHub</title>
+    </bookmark>
+    <bookmark href="https://research.facebook.com/research-areas/" id="80">
+      <title>Research Areas | Meta Research</title>
+    </bookmark>
+    <bookmark href="https://singularityhub.com/2018/09/13/why-rigettis-new-quantum-hybrid-cloud-service-is-a-pretty-big-deal/#sm.00036cb881ek9e7wq9u1enr5lbpja" id="81">
+      <title>Why Rigetti&apos;s New Quantum Hybrid Cloud Service Is a Big Deal</title>
+    </bookmark>
+  </folder>
+  <folder id="25">
+    <title>Review</title>
+    <folder id="82">
+      <title>Unclassified</title>
+      <bookmark href="https://online.stanford.edu/explore?type=All&amp;topics%5B1043%5D=1043&amp;topics%5B1050%5D=1050&amp;topics%5B1048%5D=1048&amp;topics%5B1072%5D=1072&amp;topics%5B1045%5D=1045&amp;topics%5B1042%5D=1042&amp;topics%5B1046%5D=1046&amp;topics%5B1044%5D=1044&amp;topics%5B1055%5D=1055&amp;topics%5B1071%5D=1071&amp;free_or_paid%5Bfree%5D=free&amp;filter%5B0%5D=free_or_paid%3Afree&amp;filter%5B1%5D=topic%3A1042&amp;filter%5B2%5D=topic%3A1043&amp;filter%5B3%5D=topic%3A1045&amp;filter%5B4%5D=topic%3A1046&amp;items_per_page=12&amp;keywords=" id="201">
+        <title>Explore | Stanford Online</title>
+      </bookmark>
+      <bookmark href="https://read.amazon.com/kindle-library" id="202">
+        <title>Kindle</title>
+      </bookmark>
+    </folder>
+  </folder>
+  <folder id="26">
+    <title>[Backup]</title>
+    <folder id="83">
+      <title>Masterpieces</title>
+      <bookmark href="https://martinfowler.com/articles/data-monolith-to-mesh.html" id="203">
+        <title>How to Move Beyond a Monolithic Data Lake to a Distributed Data Mesh</title>
+      </bookmark>
+      <bookmark href="https://martinfowler.com/articles/data-mesh-principles.html" id="204">
+        <title>Data Mesh Principles and Logical Architecture</title>
+      </bookmark>
+      <bookmark href="https://www.confluent.io/blog/data-dichotomy-rethinking-the-way-we-treat-data-and-services/" id="205">
+        <title>Microservices: Rethinking the Way We Treat Data and Services | Confluent</title>
+      </bookmark>
+      <bookmark href="https://cheatsheetseries.owasp.org/index.html" id="206">
+        <title>Introduction - OWASP Cheat Sheet Series</title>
+      </bookmark>
+      <bookmark href="https://www.linkedin.com/feed/update/urn:li:activity:7135141262445199360/" id="207">
+        <title>Vittorio</title>
+      </bookmark>
+      <bookmark href="https://ntrs.nasa.gov/api/citations/20220012523/downloads/McClelland-Generative%20Design%20SPIE%202022.pdf" id="208">
+        <title>McClelland-Generative Design SPIE 2022.pdf</title>
+      </bookmark>
+      <bookmark href="https://hbr.org/2023/02/how-microsoft-became-innovative-again" id="209">
+        <title>How Microsoft Became Innovative Again</title>
+      </bookmark>
+      <bookmark href="https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights/technologys-generational-moment-with-generative-ai-a-cio-and-cto-guide?utm_medium=DSMN8&amp;utm_source=LinkedIn&amp;utm_user=14419235634748648" id="210">
+        <title>A CIO and CTO technology guide to generative AI | McKinsey</title>
+      </bookmark>
+      <bookmark href="https://www.infoq.com/articles/what-software-architecture/" id="211">
+        <title>Software Architecture: It Might Not Be What You Think It Is</title>
+      </bookmark>
+      <bookmark href="https://webinar.gartner.com/689201/agenda/session/1539147" id="212">
+        <title>Agenda | AI Agents: The Next Big Thing in AI</title>
+      </bookmark>
+      <bookmark href="https://blogs.microsoft.com/on-the-issues/2025/01/03/the-golden-opportunity-for-american-ai/" id="352">
+        <title>The Golden Opportunity for American AI - Microsoft On the Issues</title>
+      </bookmark>
+    </folder>
+    <folder id="84">
+      <title>Blog and Thought Leader</title>
+      <bookmark href="https://www.antirez.com/latest/0" id="213">
+        <title>List of posts - &lt;antirez&gt;</title>
+      </bookmark>
+      <bookmark href="https://retireinprogress.com/" id="214">
+        <title>Retire In Progress</title>
+      </bookmark>
+    </folder>
+    <folder id="85">
+      <title>Featured</title>
+      <bookmark href="https://www.gartner.com/myhomepage" id="215">
+        <title>My Gartner</title>
+      </bookmark>
+      <bookmark href="https://www.mckinsey.com/industries/industrials-and-electronics/our-insights" id="216">
+        <title>Industrials and Electronics Insights | McKinsey &amp; Company</title>
+      </bookmark>
+      <bookmark href="https://www.infoq.com/" id="217">
+        <title>InfoQ: Software Development News, Trends &amp; Best Practices</title>
+      </bookmark>
+      <bookmark href="https://www.thoughtworks.com/" id="218">
+        <title>Thoughtworks: A global technology consultancy | Thoughtworks</title>
+      </bookmark>
+      <bookmark href="https://netflixtechblog.com/" id="219">
+        <title>Netflix TechBlog</title>
+      </bookmark>
+      <bookmark href="https://engineering.atspotify.com/" id="220">
+        <title>Spotify Engineering</title>
+      </bookmark>
+      <bookmark href="https://netflix.github.io/" id="221">
+        <title>Netflix Open Source Software Center</title>
+      </bookmark>
+      <bookmark href="https://eng.uber.com/" id="222">
+        <title>Uber Engineering Blog</title>
+      </bookmark>
+      <bookmark href="https://db-engines.com/en/" id="223">
+        <title>DB-Engines - Knowledge Base of Relational and NoSQL Database Management Systems</title>
+      </bookmark>
+      <bookmark href="https://itrevolution.com/" id="224">
+        <title>IT Revolution | Publishing, Events &amp; Research | Founded by Gene Kim</title>
+      </bookmark>
+      <bookmark href="https://publications.opengroup.org/" id="353">
+        <title>The Open Group Library</title>
+      </bookmark>
+      <bookmark href="https://intelligence.weforum.org/" id="354">
+        <title>Strategic Intelligence</title>
+      </bookmark>
+      <bookmark href="https://www.citigroup.com/global/insights/citigps" id="355">
+        <title>Global Investment Bank and Financial Services | Citi</title>
+      </bookmark>
+      <bookmark href="https://microsoft.myhbp.org/leadingedge/home" id="356">
+        <title>Home - LeadingEdge</title>
+      </bookmark>
+      <folder id="357">
+        <title>Blogs</title>
+        <bookmark href="https://www.antirez.com/latest/0" id="397">
+          <title>List of posts - &lt;antirez&gt;</title>
+        </bookmark>
+        <bookmark href="https://retireinprogress.com/" id="398">
+          <title>Retire In Progress</title>
+        </bookmark>
+      </folder>
+      <folder id="358">
+        <title>Masterpieces</title>
+        <bookmark href="https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights/technologys-generational-moment-with-generative-ai-a-cio-and-cto-guide?utm_medium=DSMN8&amp;utm_source=LinkedIn&amp;utm_user=14419235634748648" id="399">
+          <title>A CIO and CTO technology guide to generative AI | McKinsey</title>
+        </bookmark>
+        <bookmark href="https://webinar.gartner.com/689201/agenda/session/1539147" id="400">
+          <title>Agenda | AI Agents: The Next Big Thing in AI</title>
+        </bookmark>
+        <bookmark href="https://hbr.org/2023/02/how-microsoft-became-innovative-again" id="401">
+          <title>How Microsoft Became Innovative Again</title>
+        </bookmark>
+        <bookmark href="https://cheatsheetseries.owasp.org/index.html" id="402">
+          <title>Introduction - OWASP Cheat Sheet Series</title>
+        </bookmark>
+        <bookmark href="https://ntrs.nasa.gov/api/citations/20220012523/downloads/McClelland-Generative%20Design%20SPIE%202022.pdf" id="403">
+          <title>McClelland-Generative Design SPIE 2022.pdf</title>
+        </bookmark>
+        <bookmark href="https://www.confluent.io/blog/data-dichotomy-rethinking-the-way-we-treat-data-and-services/" id="404">
+          <title>Microservices: Rethinking the Way We Treat Data and Services | Confluent</title>
+        </bookmark>
+        <bookmark href="https://www.infoq.com/articles/what-software-architecture/" id="405">
+          <title>Software Architecture: It Might Not Be What You Think It Is</title>
+        </bookmark>
+        <bookmark href="https://blogs.microsoft.com/on-the-issues/2025/01/03/the-golden-opportunity-for-american-ai/" id="406">
+          <title>The Golden Opportunity for American AI - Microsoft On the Issues</title>
+        </bookmark>
+        <bookmark href="https://www.linkedin.com/feed/update/urn:li:activity:7135141262445199360/" id="407">
+          <title>Vittorio</title>
+        </bookmark>
+      </folder>
+      <bookmark href="https://dl.acm.org/doi/10.1145/3779312?__cf_chl_f_tk=bZ0oFlCovmTfAN50y5uXoTAH4CQp0SqlgLHGNGT10K0-1783069168-1.0.1.1-mj8N9T.Cc0mtFl5pCSqr8UW_z80jeHNrVB0O32o67cM" id="359">
+        <title>Redefining the Software Engineering Profession for AI | Communications of the ACM</title>
+      </bookmark>
+    </folder>
+    <folder id="86">
+      <title>Tools</title>
+      <folder id="225">
+        <title>Visuals</title>
+        <bookmark href="https://thenounproject.com/" id="285">
+          <title>Noun Project: Free Icons &amp; Stock Photos for Everything</title>
+        </bookmark>
+      </folder>
+      <bookmark href="https://cloudshark.io/" id="226">
+        <title>CloudShark - Network Analysis Evolved | CloudShark: Network Analysis Evolved</title>
+      </bookmark>
+      <bookmark href="https://toolbox.googleapps.com/apps/main/" id="227">
+        <title>Google Admin Toolbox</title>
+      </bookmark>
+      <bookmark href="https://whois.domaintools.com/" id="228">
+        <title>Whois Lookup, Domain Availability &amp; IP Search - DomainTools</title>
+      </bookmark>
+      <bookmark href="http://www.yopmail.com/en/" id="229">
+        <title>YOPmail - Disposable Email Address</title>
+      </bookmark>
+      <bookmark href="https://www.slidegeeks.com/business/product/technology-free-powerpoint-slide" id="230">
+        <title>Technology Free PowerPoint Slide - PowerPoint Templates</title>
+      </bookmark>
+      <bookmark href="https://www.slidegeeks.com/business/product/competition-concept01-powerpoint-icon-c" id="231">
+        <title>Competition Concept01 PowerPoint Icon C - PowerPoint Icons</title>
+      </bookmark>
+      <bookmark href="https://search.slidegeeks.com/search?w=*" id="232">
+        <title>All Products - Slide Geeks</title>
+      </bookmark>
+      <bookmark href="https://theslidequest.com/" id="233">
+        <title>Create Powerful Presentations, Easy! — Slidequest</title>
+      </bookmark>
+      <folder id="234">
+        <title>Personal</title>
+        <bookmark href="https://app.grammarly.com/" id="286">
+          <title>My Grammarly - Grammarly</title>
+        </bookmark>
+        <bookmark href="https://lastpass.com/?ac=1&amp;lpnorefresh=1" id="287">
+          <title>My LastPass Vault</title>
+        </bookmark>
+        <bookmark href="https://www.deepl.com/translator#de/en/Ich%20habe%20von%20Microsoft%20eine%20Anfrage%20erhalten%2C%20und%20zwar%20von%20der%20Abteilung%20Innovation%20zum%20Thema%20%C2%ABLab%20of%20future%C2%BB.%0A%0AMicrosoft%20ist%20mit%20verschiedenen%20unserer%20Kunden%20in%20Kontakt%2C%20um%20gr%C3%B6ssere%20Projekte%20umzusetzen%20und%20auch%0AGrundlagenforschung%20f%C3%BCr%20Automatisierung%20und%20Effizienzsteigerung%20im%20Labor%20zu%20machen.%0ADabei%20sind%20sie%20auch%20auf%20Probleme%20mit%20unseren%20Ger%C3%A4ten%20(v.a.%20der%20Software%20wie%20ich%20das%20verstanden%20habe)%20gestossen%2C%0Aund%20Microsoft%20hat%20v%C3%B6llig%20unverbindlich%20angeboten%2C%20diese%20Probleme%20mit%20uns%20zu%20diskutieren%20und%20L%C3%B6sungen%20zu%20erarbeiten%2C%0Aum%20uns%20wie%20auch%20unseren%20Partnern%20weiterzuhelfen.%20Ich%20sehe%20durchaus%20Potenzial%2C%20unsere%20Produkte%20besser%20zu%20machen%0Aund%20damit%20gem%C3%A4ss%20unsere%20Vision%20die%20Zukunft%20zu%20verbessern%2C%20aber%20auch%20k%C3%BCnftiges%20Business%20zu%20generieren.%0A%0AIch%20glaube%2C%20das%20ist%20etwas%20was%20am%20besten%20bei%20dir%20und%20deinem%20Team%20aufgehoben%20ist%2C%20darum%20schreibe%20ich%20dich%20direkt%20an.%0AFalls%20das%20falsch%20ist%20lasse%20es%20mich%20bitte%20wissen!%20Vartika%20Parikh%20von%20Microsoft%20w%C3%BCrde%20sich%20bei%20dir%20melden%20und%20den%20Kontakt%0Azur%20Spezialistin%20Araceli%20Beltr%C3%A1n%20Rodr%C3%ADguez%20%E2%80%93%20Manufacturing%20Senior%20Industry%20Advisor%2C%20Pharma%20%26%20Life%20Science%20von%20Microsoft%20vermitteln.%0A" id="288">
+          <title>DeepL Translate: The world&apos;s most accurate translator</title>
+        </bookmark>
+        <bookmark href="https://www.fiverr.com/v4/users/corradoi/orders/FO190C428243/activities" id="289">
+          <title>Fiverr / corradoi / Shopping / Status of your order No.FO190C428243</title>
+        </bookmark>
+        <bookmark href="https://thenounproject.com/" id="290">
+          <title>Noun Project - Icons for Everything</title>
+        </bookmark>
+        <bookmark href="https://books.google.com/ngrams/graph?content=Sorry+if+I+bother+you%2CSorry+if+I+bothered+you%2CSorry+to+bother+you%2CSorry+if+I+am+bothering&amp;year_start=1800&amp;year_end=2000&amp;corpus=15&amp;smoothing=3&amp;share=&amp;direct_url=t1%3B%2CSorry%20if%20I%20bothered%20you%3B%2Cc0%3B.t1%3B%2CSorry%20to%20bother%20you%3B%2Cc0#t1%3B%2CSorry%20if%20I%20bothered%20you%3B%2Cc0%3B.t1%3B%2CSorry%20to%20bother%20you%3B%2Cc0" id="291">
+          <title>Google Ngram Viewer</title>
+        </bookmark>
+        <bookmark href="https://toolbox.googleapps.com/apps/main/" id="292">
+          <title>G Suite toolbox</title>
+        </bookmark>
+        <bookmark href="http://whois.domaintools.com/" id="293">
+          <title>Whois Lookup, Domain Availability &amp; IP Search - DomainTools</title>
+        </bookmark>
+        <bookmark href="http://www.yopmail.com/en/" id="294">
+          <title>YOPmail - Disposable Email Address</title>
+        </bookmark>
+        <bookmark href="https://www.opera.com/computer/features/free-vpn" id="295">
+          <title>Free VPN | Browser with built-in VPN | Download | Opera</title>
+        </bookmark>
+        <bookmark href="https://www.cloudshark.org/" id="408">
+          <title>CloudShark - The easiest way to analyze and share network capture files. | CloudShark</title>
+        </bookmark>
+        <bookmark href="https://www.remove.bg/" id="409">
+          <title>Remove Background from Image for Free – remove.bg</title>
+        </bookmark>
+        <bookmark href="https://unsplash.com/" id="410">
+          <title>Beautiful Free Images &amp; Pictures | Unsplash</title>
+        </bookmark>
+        <bookmark href="https://emojipedia.org/" id="411">
+          <title>📙 Emojipedia — 😃 Home of Emoji Meanings 💁👌🎍😍</title>
+        </bookmark>
+      </folder>
+      <bookmark href="https://unsplash.com/" id="360">
+        <title>Beautiful Free Images &amp; Pictures | Unsplash</title>
+      </bookmark>
+      <bookmark href="https://www.cloudshark.org/" id="361">
+        <title>CloudShark - The easiest way to analyze and share network capture files. | CloudShark</title>
+      </bookmark>
+      <bookmark href="https://www.deepl.com/translator#de/en/Ich%20habe%20von%20Microsoft%20eine%20Anfrage%20erhalten%2C%20und%20zwar%20von%20der%20Abteilung%20Innovation%20zum%20Thema%20%C2%ABLab%20of%20future%C2%BB.%0A%0AMicrosoft%20ist%20mit%20verschiedenen%20unserer%20Kunden%20in%20Kontakt%2C%20um%20gr%C3%B6ssere%20Projekte%20umzusetzen%20und%20auch%0AGrundlagenforschung%20f%C3%BCr%20Automatisierung%20und%20Effizienzsteigerung%20im%20Labor%20zu%20machen.%0ADabei%20sind%20sie%20auch%20auf%20Probleme%20mit%20unseren%20Ger%C3%A4ten%20(v.a.%20der%20Software%20wie%20ich%20das%20verstanden%20habe)%20gestossen%2C%0Aund%20Microsoft%20hat%20v%C3%B6llig%20unverbindlich%20angeboten%2C%20diese%20Probleme%20mit%20uns%20zu%20diskutieren%20und%20L%C3%B6sungen%20zu%20erarbeiten%2C%0Aum%20uns%20wie%20auch%20unseren%20Partnern%20weiterzuhelfen.%20Ich%20sehe%20durchaus%20Potenzial%2C%20unsere%20Produkte%20besser%20zu%20machen%0Aund%20damit%20gem%C3%A4ss%20unsere%20Vision%20die%20Zukunft%20zu%20verbessern%2C%20aber%20auch%20k%C3%BCnftiges%20Business%20zu%20generieren.%0A%0AIch%20glaube%2C%20das%20ist%20etwas%20was%20am%20besten%20bei%20dir%20und%20deinem%20Team%20aufgehoben%20ist%2C%20darum%20schreibe%20ich%20dich%20direkt%20an.%0AFalls%20das%20falsch%20ist%20lasse%20es%20mich%20bitte%20wissen!%20Vartika%20Parikh%20von%20Microsoft%20w%C3%BCrde%20sich%20bei%20dir%20melden%20und%20den%20Kontakt%0Azur%20Spezialistin%20Araceli%20Beltr%C3%A1n%20Rodr%C3%ADguez%20%E2%80%93%20Manufacturing%20Senior%20Industry%20Advisor%2C%20Pharma%20%26%20Life%20Science%20von%20Microsoft%20vermitteln.%0A" id="362">
+        <title>DeepL Translate: The world&apos;s most accurate translator</title>
+      </bookmark>
+      <bookmark href="https://www.fiverr.com/v4/users/corradoi/orders/FO190C428243/activities" id="363">
+        <title>Fiverr / corradoi / Shopping / Status of your order No.FO190C428243</title>
+      </bookmark>
+      <bookmark href="https://www.opera.com/computer/features/free-vpn" id="364">
+        <title>Free VPN | Browser with built-in VPN | Download | Opera</title>
+      </bookmark>
+      <bookmark href="https://toolbox.googleapps.com/apps/main/" id="365">
+        <title>G Suite toolbox</title>
+      </bookmark>
+      <bookmark href="https://books.google.com/ngrams/graph?content=Sorry+if+I+bother+you%2CSorry+if+I+bothered+you%2CSorry+to+bother+you%2CSorry+if+I+am+bothering&amp;year_start=1800&amp;year_end=2000&amp;corpus=15&amp;smoothing=3&amp;share=&amp;direct_url=t1%3B%2CSorry%20if%20I%20bothered%20you%3B%2Cc0%3B.t1%3B%2CSorry%20to%20bother%20you%3B%2Cc0#t1%3B%2CSorry%20if%20I%20bothered%20you%3B%2Cc0%3B.t1%3B%2CSorry%20to%20bother%20you%3B%2Cc0" id="366">
+        <title>Google Ngram Viewer</title>
+      </bookmark>
+      <bookmark href="https://app.grammarly.com/" id="367">
+        <title>My Grammarly - Grammarly</title>
+      </bookmark>
+      <bookmark href="https://lastpass.com/?ac=1&amp;lpnorefresh=1" id="436">
+        <title>My LastPass Vault</title>
+      </bookmark>
+      <bookmark href="https://thenounproject.com/" id="437">
+        <title>Noun Project - Icons for Everything</title>
+      </bookmark>
+      <bookmark href="https://thenounproject.com/" id="438">
+        <title>Noun Project: Free Icons &amp; Stock Photos for Everything</title>
+      </bookmark>
+      <bookmark href="https://www.remove.bg/" id="439">
+        <title>Remove Background from Image for Free – remove.bg</title>
+      </bookmark>
+      <bookmark href="http://whois.domaintools.com/" id="440">
+        <title>Whois Lookup, Domain Availability &amp; IP Search - DomainTools</title>
+      </bookmark>
+      <bookmark href="http://www.yopmail.com/en/" id="441">
+        <title>YOPmail - Disposable Email Address</title>
+      </bookmark>
+      <bookmark href="https://emojipedia.org/" id="442">
+        <title>📙 Emojipedia — 😃 Home of Emoji Meanings 💁👌🎍😍</title>
+      </bookmark>
+    </folder>
+    <folder id="87">
+      <title>Trainings</title>
+      <folder id="235">
+        <title>Backlog-Legacy</title>
+        <folder id="296">
+          <title>Insead</title>
+          <bookmark href="https://online.insead.edu/class/lci-oep-2021-october/" id="315">
+            <title>Leadership Communication with Impact - 2021 October</title>
+          </bookmark>
+          <bookmark href="https://mydevelopmentspace.com/pla/initial" id="316">
+            <title>My Development Space</title>
+          </bookmark>
+          <bookmark href="https://app.peergrade.io/student/courses/70e14d9a-571a-4e07-aab5-307751056530" id="317">
+            <title>Peergrade</title>
+          </bookmark>
+        </folder>
+        <bookmark href="https://developers.google.com/machine-learning/crash-course/" id="297">
+          <title>Machine Learning Crash Course  |  Google Developers</title>
+        </bookmark>
+        <bookmark href="https://www.udacity.com/" id="298">
+          <title>Learn the Latest Tech Skills; Advance Your Career | Udacity</title>
+        </bookmark>
+        <bookmark href="https://www.edx.org/" id="299">
+          <title>edX | Free Online Courses by Harvard, MIT, &amp; more | edX</title>
+        </bookmark>
+        <bookmark href="https://www.coursera.org/learn/process-mining/home/welcome" id="300">
+          <title>Process Mining: Data science in Action - Home | Coursera</title>
+        </bookmark>
+        <bookmark href="https://scaledagile.com/training/safe-for-architects/" id="301">
+          <title>SAFe for Architects Course | Agile Release Trains | Scaled Agile</title>
+        </bookmark>
+        <bookmark href="https://training.mulesoft.com/course/getting-started-mule4" id="302">
+          <title>Getting Started with Anypoint Platform (Mule 4) course | MuleSoft Training</title>
+        </bookmark>
+        <bookmark href="https://explore.skillbuilder.aws/learn/course/external/view/elearning/134/aws-cloud-practitioner-essentials" id="303">
+          <title>AWS Skill Builder</title>
+        </bookmark>
+        <bookmark href="https://www.speakmoreclearly.com/american-accent-online-course-new/?gclid=CjwKCAjwoduRBhA4EiwACL5RP6kkEAIrt3ybFjVEmqdDCYCQQOpYubAzfQkS0BFChGoLkhhLyUYV4xoCQSMQAvD_BwE" id="304">
+          <title>American Accent Online Course - speakmoreclearly.com</title>
+        </bookmark>
+      </folder>
+    </folder>
+    <folder id="88">
+      <title>Tech - Azure</title>
+      <bookmark href="https://github.com/helderpinto/AzureOptimizationEngine" id="236">
+        <title>GitHub - helderpinto/AzureOptimizationEngine: The Azure Optimization Engine is an extensible solution designed to generate optimization recommendations for your Azure environment. See it like a fully customizable Azure Advisor.</title>
+      </bookmark>
+      <bookmark href="https://www.microsoft.com/insidetrack/blog/modernizing-enterprise-integration-services-at-microsoft-with-microsoft-azure/" id="237">
+        <title>Modernizing enterprise integration services at Microsoft with Microsoft Azure - Inside Track Blog</title>
+      </bookmark>
+    </folder>
+    <folder id="89">
+      <title>Industry - I4.0 - Industry Associations</title>
+      <bookmark href="https://open-manufacturing.org/" id="238">
+        <title>A global alliance solving critical manufacturing challenges - Open Manufacturing Platform</title>
+      </bookmark>
+      <bookmark href="https://www.plcopen.org/" id="239">
+        <title>PLCopen | for efficiency in automation</title>
+      </bookmark>
+      <bookmark href="https://www.namur.net/en/index.html" id="240">
+        <title>NAMUR – User Association of Automation Technology in Process Industries</title>
+      </bookmark>
+      <bookmark href="https://www.open-scs.org/" id="241">
+        <title>Home - OPEN SCS</title>
+      </bookmark>
+      <bookmark href="https://www.iiconsortium.org/" id="242">
+        <title>Home - Industry IoT Consortium</title>
+      </bookmark>
+      <bookmark href="https://opcfoundation.org/" id="243">
+        <title>Home Page - OPC Foundation</title>
+      </bookmark>
+      <bookmark href="https://www.isa.org/" id="244">
+        <title>International Society of Automation (ISA)</title>
+      </bookmark>
+      <bookmark href="https://mesa.org/" id="245">
+        <title>Home - Manufacturing Enterprise Solutions Association | MESA International</title>
+      </bookmark>
+      <bookmark href="https://www.digitaltwinconsortium.org/" id="246">
+        <title>Home - Digital Twin Consortium</title>
+      </bookmark>
+      <bookmark href="https://mesa.org/topics-resources/mesa-model/" id="247">
+        <title>MESA Model - Manufacturing Enterprise Solutions Association | MESA International</title>
+      </bookmark>
+      <bookmark href="https://www.opengroup.org/forum/open-process-automation-forum" id="368">
+        <title>Open Process Automation™ Forum | The Open Group Website</title>
+      </bookmark>
+      <bookmark href="https://www.omac.org/packaging-work-group" id="369">
+        <title>Packaging Work Group</title>
+      </bookmark>
+      <bookmark href="https://universalautomation.org/" id="370">
+        <title>UniversalAutomation.Org - Unlock your automation !</title>
+      </bookmark>
+      <bookmark href="https://www.manufacturingtechnologytoday.com/" id="371">
+        <title>Manufacturing Technology Today</title>
+      </bookmark>
+      <bookmark href="https://www.cesmii.org/" id="372">
+        <title>CESMII</title>
+      </bookmark>
+      <bookmark href="https://openindustry4.com/" id="373">
+        <title>Home</title>
+      </bookmark>
+      <bookmark href="https://omigroup.org/" id="374">
+        <title>Open Metaverse Interoperability Group - omigroup</title>
+      </bookmark>
+      <bookmark href="https://www.w3.org/press-releases/2023/enhanced-web-of-things-connects-diverse-iot-ecosystems/" id="375">
+        <title>Enhanced Web of Things connects diverse IoT ecosystems | 2023 | Press releases | W3C</title>
+      </bookmark>
+      <bookmark href="https://projects.eclipse.org/projects/dt.esmf" id="376">
+        <title>Eclipse Semantic Modeling Framework (ESMF) | projects.eclipse.org</title>
+      </bookmark>
+      <folder id="377">
+        <title>Archive</title>
+      </folder>
+    </folder>
+    <folder id="90">
+      <title>Industry - I4.0 - ET</title>
+    </folder>
+    <folder id="91">
+      <title>Industry - I4.0 - OT and IIOT</title>
+      <folder id="248">
+        <title>MSFT- Hybrid (IIoT)</title>
+        <bookmark href="https://github.com/project-akri/akri" id="305">
+          <title>GitHub - project-akri/akri: A Kubernetes Resource Interface for the Edge</title>
+        </bookmark>
+        <bookmark href="https://techcommunity.microsoft.com/t5/azure-data-explorer-blog/storing-opc-ua-information-models-in-azure-data-explorer/ba-p/4026776" id="306">
+          <title>Storing OPC UA Information Models in Azure Data Explorer - Microsoft Community Hub</title>
+        </bookmark>
+        <bookmark href="https://www.microsoft.com/en-us/industry/blog/manufacturing-and-mobility/mobility/2024/01/09/accelerate-automotive-transformation-with-new-solutions-from-microsoft/" id="307">
+          <title>Accelerate automotive transformation with new solutions from Microsoft - Microsoft Industry Blogs</title>
+        </bookmark>
+        <bookmark href="https://www.microsoft.com/en-us/industry/manufacturing/microsoft-cloud-for-manufacturing" id="308">
+          <title>Microsoft Cloud for Manufacturing | Microsoft</title>
+        </bookmark>
+        <bookmark href="https://github.com/digitaltwinconsortium/ManufacturingOntologies" id="309">
+          <title>GitHub - digitaltwinconsortium/ManufacturingOntologies: A reference solution for leveraging manufacturing ontologies.</title>
+        </bookmark>
+        <bookmark href="https://github.com/OPCFoundation" id="310">
+          <title>OPC Foundation · GitHub</title>
+        </bookmark>
+        <bookmark href="https://github.com/digitaltwinconsortium/ManufacturingOntologies#enabling-automatic-asset-onboarding-with-azure-openai-service" id="311">
+          <title>GitHub - digitaltwinconsortium/ManufacturingOntologies: A reference solution for leveraging manufacturing ontologies.</title>
+        </bookmark>
+        <bookmark href="https://opcconnect.opcfoundation.org/2023/03/building-the-industrial-metaverse-with-open-interoperability-standards/" id="312">
+          <title>Building the Industrial Metaverse with Open Interoperability Standards – OPC Connect</title>
+        </bookmark>
+        <bookmark href="https://github.com/OPCFoundation/UA-CloudMetaverse" id="313">
+          <title>GitHub - OPCFoundation/UA-CloudMetaverse: OPC UA Metaverse reference implementation leveraging Unity</title>
+        </bookmark>
+      </folder>
+      <bookmark href="https://github.com/factory-x/essential-industrial-automation-links" id="249">
+        <title>GitHub - factory-x/essential-industrial-automation-links: Essential Industrial Automation Links</title>
+      </bookmark>
+      <bookmark href="https://www.automation.com/" id="250">
+        <title>Automation.com - News &amp; Resources for Industrial Automation</title>
+      </bookmark>
+      <bookmark href="https://www.bentley.com/en/products/product-line/digital-twins/itwin" id="251">
+        <title>Digital Twin Technology Software | iTwin | Bentley Systems</title>
+      </bookmark>
+      <bookmark href="https://www.honeywellforge.ai/us/en/industries/industrial" id="252">
+        <title>Industrial Software for Digital Transformation | Honeywell Forge</title>
+      </bookmark>
+      <bookmark href="https://go.adlinktech.com/GQ-Ready-for-Deployment-EOS-i-AI-Machine-Vision-System_LP.html?utm_source=automation-com&amp;utm_medium=referral&amp;utm_campaign=" id="253">
+        <title>ADLINK</title>
+      </bookmark>
+      <bookmark href="https://litmus.io/" id="254">
+        <title>Home - Litmus</title>
+      </bookmark>
+      <bookmark href="https://inductiveautomation.com/ignition/" id="255">
+        <title>One Industrial Platform for SCADA, IIoT, MES, and More | Ignition</title>
+      </bookmark>
+      <bookmark href="https://nats.io/" id="256">
+        <title>NATS.io – Cloud Native, Open Source, High-performance Messaging</title>
+      </bookmark>
+      <bookmark href="https://iot.eclipse.org/" id="257">
+        <title>Eclipse IoT - Leading open source community for IoT innovation</title>
+      </bookmark>
+      <bookmark href="https://www.softwareag.cloud/site/product/cumulocity-iot.html#/" id="378">
+        <title>Cumulocity IoT</title>
+      </bookmark>
+      <bookmark href="https://www.atomiton.com/platforms" id="379">
+        <title>Atomiton Website | Platforms Page</title>
+      </bookmark>
+      <bookmark href="http://openhybrid.org/what-is-open-hybrid.html" id="380">
+        <title>What is Open Hybrid?</title>
+      </bookmark>
+      <bookmark href="https://developer.nvidia.com/embedded-computing" id="381">
+        <title>Autonomous Machines | NVIDIA Developer</title>
+      </bookmark>
+      <bookmark href="https://www.windriver.com/" id="382">
+        <title>Wind River Software | Safe, Secure, Reliable</title>
+      </bookmark>
+      <bookmark href="https://en.wikipedia.org/wiki/Highway_Addressable_Remote_Transducer_Protocol" id="383">
+        <title>Highway Addressable Remote Transducer Protocol - Wikipedia</title>
+      </bookmark>
+      <bookmark href="https://www.unified-automation.com/index.html" id="384">
+        <title>Home - Unified Automation</title>
+      </bookmark>
+      <bookmark href="https://kubeedge.io/en/" id="385">
+        <title>KubeEdge</title>
+      </bookmark>
+      <bookmark href="https://info.softwaretoolbox.com/opc-protocol-conversion-solutions?utm_campaign=Automation.com%202022&amp;utm_source=email&amp;utm_content=ACOM-Factory-Automation-08252022" id="386">
+        <title>OPC Protocol Conversion - DA UA A&amp;E A&amp;C AE AC MQTT Database Modbus</title>
+      </bookmark>
+      <bookmark href="https://www.linkedin.com/feed/update/urn:li:activity:7130863891152031744/" id="443">
+        <title>Post | Feed | LinkedIn</title>
+      </bookmark>
+    </folder>
+    <folder id="92">
+      <title>Industry - I4.0 - Manufacturing Operational Excellence</title>
+      <folder id="258">
+        <title>MSFT</title>
+        <bookmark href="https://microsoft.sharepoint.com/teams/OmegaProgram" id="314">
+          <title>Omega Digital Transformers Hub - Home</title>
+        </bookmark>
+      </folder>
+      <bookmark href="https://www.scandit.com/" id="259">
+        <title>Scandit: Smart Data Capture and Barcode Scanning Software</title>
+      </bookmark>
+      <bookmark href="https://sightcall.com/de/" id="260">
+        <title>SightCall | Ortsunabhängig sehen und anleiten</title>
+      </bookmark>
+      <bookmark href="https://www.xmreality.com/" id="261">
+        <title>XMReality - Visual Assistance designed for your Enterprise</title>
+      </bookmark>
+      <bookmark href="https://taqtile.com/" id="262">
+        <title>Manifest® AR-enabled work instruction and remote assistance</title>
+      </bookmark>
+      <bookmark href="https://www.cpplusworld.com/" id="263">
+        <title>CP Plus: Advanced Security &amp; Surveillance Solutions</title>
+      </bookmark>
+      <bookmark href="https://www.poka.io/" id="264">
+        <title>Poka</title>
+      </bookmark>
+      <bookmark href="https://docs.google.com/presentation/d/1cg3AR4ZNTqGfsZ3A-1rG849bRH5tY7DfFidTkf_CEAg/edit#slide=id.g5a676a89e4_0_0" id="265">
+        <title>Tulip Overview for Philip Morris - Google Slides</title>
+      </bookmark>
+      <bookmark href="https://www.dozuki.com/" id="266">
+        <title>Dozuki | Manufacturing Connected Worker Platform</title>
+      </bookmark>
+      <bookmark href="https://immerse.io/" id="267">
+        <title>Immerse - VR Training Software for Enterprise - Create, Scale and Measure VR Learning &amp; Training</title>
+      </bookmark>
+    </folder>
+    <folder id="412">
+      <title>Industry - I4.0 - Consulting</title>
+      <bookmark href="https://www.i-scoop.eu/" id="413">
+        <title>i-SCOOP | Digital business and transformation hub</title>
+      </bookmark>
+      <bookmark href="https://www.smarterchains.com/" id="414">
+        <title>This is where Industry 4.0 happens | SmarterChains</title>
+      </bookmark>
+      <bookmark href="https://www.gellify.com/it/" id="415">
+        <title>Gellify | Gellify</title>
+      </bookmark>
+    </folder>
+    <folder id="467">
+      <title>Industry - I4.0 Use Cases</title>
+      <bookmark href="https://www.linkedin.com/pulse/industrial-ai-25-use-cases-sustainable-business-outcomes-colin-masson-pwg5c%3FtrackingId=qsDVYE%252Fn2KDu4dVtBe2g%252BQ%253D%253D/?trackingId=qsDVYE%2Fn2KDu4dVtBe2g%2BQ%3D%3D" id="475">
+        <title>Industrial AI: 25 Use Cases for Sustainable Business Outcomes | LinkedIn</title>
+      </bookmark>
+    </folder>
+    <folder id="468">
+      <title>Tech - Cybersecurity</title>
+      <bookmark href="https://attack.mitre.org/" id="476">
+        <title>MITRE ATT&amp;CK®</title>
+      </bookmark>
+    </folder>
+    <folder id="487">
+      <title>Tech - Cloud &amp; Edge Foundations</title>
+      <bookmark href="https://www.cncf.io/" id="488">
+        <title>Cloud Native Computing Foundation</title>
+      </bookmark>
+      <bookmark href="https://www.eclipse.org/" id="489">
+        <title>The Community for Open Innovation and Collaboration | The Eclipse Foundation</title>
+      </bookmark>
+    </folder>
+    <folder id="490">
+      <title>Tech - Engineering</title>
+      <folder id="492">
+        <title>[Backup]</title>
+      </folder>
+      <folder id="493">
+        <title>Engineering - Technologies</title>
+        <bookmark href="https://opentelemetry.io/" id="516">
+          <title>OpenTelemetry</title>
+        </bookmark>
+        <bookmark href="https://www.gremlin.com/" id="517">
+          <title>Gremlin: Proactively improve reliability</title>
+        </bookmark>
+        <bookmark href="https://codescene.com/" id="518">
+          <title>Software Engineering Intelligence - CodeScene</title>
+        </bookmark>
+        <bookmark href="https://www.lagomframework.com/" id="519">
+          <title>Lagom - Microservices Framework</title>
+        </bookmark>
+        <bookmark href="https://www.upguard.com/" id="520">
+          <title>Third-Party Risk and Attack Surface Management Software | UpGuard</title>
+        </bookmark>
+        <bookmark href="https://alyvix.com/" id="521">
+          <title>Alyvix Home | Alyvix</title>
+        </bookmark>
+        <bookmark href="https://www.gocd.org/" id="522">
+          <title>Open Source Continuous Delivery and Release Automation Server | GoCD</title>
+        </bookmark>
+        <bookmark href="https://github.com/opendiffy/diffy" id="523">
+          <title>GitHub - opendiffy/diffy</title>
+        </bookmark>
+        <bookmark href="https://www.cloudquery.io/" id="524">
+          <title>CloudQuery | The open-source cloud asset inventory powered by SQL</title>
+        </bookmark>
+        <bookmark href="https://blog.softwaretoolbox.com/rapid-interop-between-opc-ua-mqtt-sparkplug-b?utm_campaign=Automation.com%202022&amp;utm_source=email&amp;utm_content=ACOM-Factory-Automation-07262022" id="525">
+          <title>Enabling Rapid Interoperability Between OPC UA &amp; MQTT Sparkplug B</title>
+        </bookmark>
+        <bookmark href="https://letsencrypt.org/" id="549">
+          <title>Let&apos;s Encrypt</title>
+        </bookmark>
+      </folder>
+      <folder id="494">
+        <title>Culture and Org</title>
+        <bookmark href="https://www.allankelly.net/static/presentations/EuroPLoP2005/ConwaysLawFocusGroup.pdf" id="526">
+          <title>Microsoft Word - Web version Conways Law focus group write up.doc</title>
+        </bookmark>
+        <bookmark href="https://www.gartner.com/document/4016811?ref=onboardPeerBasedRecosEmail" id="527">
+          <title>Organize for Agility With Team Topologies</title>
+        </bookmark>
+        <bookmark href="https://github.com/tomski/BoilingFrogs/blob/improved-visual-design/GCHQ_Boiling_Frogs.pdf" id="528">
+          <title>BoilingFrogs/GCHQ_Boiling_Frogs.pdf at improved-visual-design · tomski/BoilingFrogs · GitHub</title>
+        </bookmark>
+        <bookmark href="https://github.com/TeamTopologies/Team-Shape-Templates" id="529">
+          <title>GitHub - TeamTopologies/Team-Shape-Templates: Templates for popular drawing and diagramming tools to represent the team types and team interaction modes in Team Topologies</title>
+        </bookmark>
+      </folder>
+      <bookmark href="https://mui.com/store/?utm_source=docs&amp;utm_medium=referral&amp;utm_campaign=home-store" id="495">
+        <title>React themes &amp; templates | MUI Store</title>
+      </bookmark>
+      <bookmark href="https://github.com/danluu/post-mortems" id="496">
+        <title>GitHub - danluu/post-mortems: A collection of postmortems. Sorry for the delay in merging PRs!</title>
+      </bookmark>
+      <bookmark href="https://nordicapis.com/ebooks/" id="497">
+        <title>ebooks Archive | Nordic APIs</title>
+      </bookmark>
+      <bookmark href="https://documentation.divio.com/introduction/" id="498">
+        <title>Introduction - Documentation System</title>
+      </bookmark>
+      <bookmark href="https://opentelemetry.io/docs/concepts/signals/" id="499">
+        <title>Signals | OpenTelemetry</title>
+      </bookmark>
+      <bookmark href="https://developers.redhat.com/blog/2019/03/12/distributed-microservices-architecture-enterprise-integration-istio-and-managed-api-gateways#" id="500">
+        <title>Distributed microservices architecture: Istio, managed API gateways and, enterprise integration | Red Hat Developer</title>
+      </bookmark>
+    </folder>
+    <folder id="491">
+      <title>IT - Data and Analytics</title>
+      <bookmark href="https://registry.opendata.aws/" id="501">
+        <title>Registry of Open Data on AWS</title>
+      </bookmark>
+      <bookmark href="https://blogs.sas.com/content/subconsciousmusings/2020/12/09/machine-learning-algorithm-use/" id="502">
+        <title>Which machine learning algorithm should I use? - The SAS Data Science Blog</title>
+      </bookmark>
+      <bookmark href="https://en.wikipedia.org/wiki/Factorial_experiment" id="503">
+        <title>Factorial experiment - Wikipedia</title>
+      </bookmark>
+      <bookmark href="https://en.wikipedia.org/wiki/Taguchi_methods" id="504">
+        <title>Taguchi methods - Wikipedia</title>
+      </bookmark>
+      <bookmark href="https://www.optaplanner.org/" id="505">
+        <title>OptaPlanner - Constraint satisfaction solver (Java™, Open Source)</title>
+      </bookmark>
+      <folder id="506">
+        <title>Masterdata and Metamodel Management</title>
+        <bookmark href="https://metaphor.io/blog/the-modern-metadata-platform" id="530">
+          <title>The Modern Metadata Platform: What, Why, and How?</title>
+        </bookmark>
+        <bookmark href="https://profisee.com/" id="531">
+          <title>Easy, Accurate &amp; Scalable Master Data Management Platform - Enterprise Master Data Management • Profisee</title>
+        </bookmark>
+        <bookmark href="https://engineering.linkedin.com/blog/2019/data-hub" id="532">
+          <title>DataHub: A generalized metadata search &amp; discovery tool | LinkedIn Engineering</title>
+        </bookmark>
+        <bookmark href="https://datahubproject.io/" id="533">
+          <title>A Metadata Platform for the Modern Data Stack | DataHub</title>
+        </bookmark>
+      </folder>
+      <bookmark href="https://cloudevents.io/" id="507">
+        <title>CloudEvents |</title>
+      </bookmark>
+    </folder>
+    <folder id="534">
+      <title>IT - AI</title>
+    </folder>
+    <folder id="535">
+      <title>IT - Strategic Planning &amp; Enterprise Architecture</title>
+      <bookmark href="https://managementconsulted.com/what-is-mece/" id="536">
+        <title>What is MECE? | Consulting Principles | Management Consulted</title>
+      </bookmark>
+      <bookmark href="https://sharkfinesse.com/business-case-software" id="537">
+        <title>Business Case Software | Shark Finesse Ltd</title>
+      </bookmark>
+      <bookmark href="https://www.businessinsider.com/googles-ranking-system-okr-2014-1?IR=T" id="538">
+        <title>Google&apos;s Ranking System, OKR</title>
+      </bookmark>
+      <bookmark href="https://www.linkedin.com/pulse/plm-interoperability-when-archimate-meets-isa-95-standard-figay/" id="539">
+        <title>(4) PLM Interoperability: when ArchiMate meets ISA-95 manufacturing standard | LinkedIn</title>
+      </bookmark>
+      <bookmark href="https://qiyuqi.gitbooks.io/nistir8107/content/English/ManufacturingStandardsLandscape.html" id="540">
+        <title>3. Manufacturing Standards Landscape · NISTIR8107</title>
+      </bookmark>
+      <bookmark href="https://www.domainlanguage.com/ddd/" id="541">
+        <title>DDD Resources - Domain Language</title>
+      </bookmark>
+      <bookmark href="https://c4model.com/" id="542">
+        <title>The C4 model for visualising software architecture</title>
+      </bookmark>
+      <folder id="543">
+        <title>Wardley Mapping</title>
+        <bookmark href="https://learnwardleymapping.com/" id="545">
+          <title>Learn Wardley Mapping</title>
+        </bookmark>
+        <bookmark href="https://www.wardleymaps.com/help-your-team-with-evolution" id="546">
+          <title>Use Evolution to help your team | Wardley Maps</title>
+        </bookmark>
+      </folder>
+      <folder id="544">
+        <title>Tools</title>
+        <bookmark href="https://www.ardoq.com/customers" id="547">
+          <title>Customer Stories | Ardoq</title>
+        </bookmark>
+        <bookmark href="https://www.leanix.net/en/" id="548">
+          <title>Enterprise Architecture, SaaS and Value Stream Management | LeanIX</title>
+        </bookmark>
+      </folder>
+    </folder>
+    <folder id="550">
+      <title>R&amp;D - Research &amp; CS</title>
+      <bookmark href="https://www.sri.com/blog/" id="554">
+        <title>Blog - SRI International</title>
+      </bookmark>
+      <bookmark href="https://paperswelove.org/" id="555">
+        <title>Papers We Love</title>
+      </bookmark>
+      <bookmark href="https://github.com/papers-we-love" id="556">
+        <title>Papers We Love · GitHub</title>
+      </bookmark>
+      <bookmark href="https://research.facebook.com/research-areas/" id="557">
+        <title>Research Areas | Meta Research</title>
+      </bookmark>
+      <bookmark href="https://www.microsoft.com/en-us/research/" id="558">
+        <title>Microsoft Research – Emerging Technology, Computer, and Software Research</title>
+      </bookmark>
+      <bookmark href="https://spectrum.ieee.org/" id="559">
+        <title>IEEE Spectrum</title>
+      </bookmark>
+    </folder>
+    <folder id="551">
+      <title>Leadership - Management and Communications</title>
+      <bookmark href="https://www.youtube.com/watch?v=rFMg1Oho48o" id="560">
+        <title>Vittorio explains OIDC in VR - YouTube</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/channel/UCuFm4ARxn306lX_OWMnz0-w" id="561">
+        <title>Verbal to Visual - YouTube</title>
+      </bookmark>
+      <bookmark href="https://edco.global/" id="562">
+        <title>Event Canvas Training and Consulting |Event Design Collective</title>
+      </bookmark>
+      <bookmark href="https://gds.blog.gov.uk/2012/12/12/a-day-in-the-life-of-a-delivery-manager/" id="563">
+        <title>A day in the life of a delivery manager - Government Digital Service</title>
+      </bookmark>
+      <bookmark href="https://www.mckinsey.com/business-functions/mckinsey-digital/our-insights/the-platform-play-how-to-operate-like-a-tech-company" id="564">
+        <title>The platform play: How to operate like a tech company | McKinsey</title>
+      </bookmark>
+      <bookmark href="https://www.gov.uk/guidance/delivery-manager" id="565">
+        <title>Delivery manager - GOV.UK</title>
+      </bookmark>
+      <bookmark href="https://corporateentrepreneurship.it/" id="566">
+        <title>Corporate Entrepreneurship 2020 - Video Challenge - XT-Corporate Entrepreneurship</title>
+      </bookmark>
+      <bookmark href="https://www.imd.org/centers/dbt/digital-business-transformation/key-performance-indicators/" id="567">
+        <title>Digital Transformation Center: Digital Transformation Key Performance Indicators</title>
+      </bookmark>
+    </folder>
+    <bookmark href="https://read.amazon.com/kindle-library" id="552">
+      <title>Kindle</title>
+    </bookmark>
+    <bookmark href="https://online.stanford.edu/explore?type=All&amp;topics%5B1043%5D=1043&amp;topics%5B1050%5D=1050&amp;topics%5B1048%5D=1048&amp;topics%5B1072%5D=1072&amp;topics%5B1045%5D=1045&amp;topics%5B1042%5D=1042&amp;topics%5B1046%5D=1046&amp;topics%5B1044%5D=1044&amp;topics%5B1055%5D=1055&amp;topics%5B1071%5D=1071&amp;free_or_paid%5Bfree%5D=free&amp;filter%5B0%5D=free_or_paid%3Afree&amp;filter%5B1%5D=topic%3A1042&amp;filter%5B2%5D=topic%3A1043&amp;filter%5B3%5D=topic%3A1045&amp;filter%5B4%5D=topic%3A1046&amp;items_per_page=12&amp;keywords=" id="553">
+      <title>Explore | Stanford Online</title>
+    </bookmark>
+    <folder id="568">
+      <title>Archive</title>
+      <folder id="569">
+        <title>TechRadar - Scouting</title>
+        <folder id="581">
+          <title>Web 3.0 - Decentralized Internet</title>
+          <bookmark href="https://medium.com/@matteozago/why-the-net-giants-are-worried-about-the-web-3-0-44b2d3620da5" id="589">
+            <title>Why the net giants are worried about the Web 3.0 – Matteo Gianpietro Zago – Medium</title>
+          </bookmark>
+          <bookmark href="https://essentia.one/" id="590">
+            <title>Essentia - Interoperations For The New Internet</title>
+          </bookmark>
+          <bookmark href="https://medium.com/@matteozago/why-the-web-3-0-matters-and-you-should-know-about-it-a5851d63c949" id="591">
+            <title>Why the Web 3.0 Matters and you should know about it</title>
+          </bookmark>
+        </folder>
+        <folder id="582">
+          <title>TechRadar - Matching Platforms</title>
+          <bookmark href="https://medium.com/@shandilya.p/what-has-revenue-employee-got-to-do-with-digital-business-model-2f60569f03fd" id="592">
+            <title>what has revenue/employee got to do with digital business model?</title>
+          </bookmark>
+          <bookmark href="https://www.quantamagazine.org/how-network-math-can-help-you-make-friends-20180820/" id="593">
+            <title>How Network Math Can Help You Make Friends | Quanta Magazine</title>
+          </bookmark>
+        </folder>
+        <folder id="583">
+          <title>TechRadar - Quantum Computing</title>
+          <bookmark href="https://singularityhub.com/2018/09/13/why-rigettis-new-quantum-hybrid-cloud-service-is-a-pretty-big-deal/#sm.00036cb881ek9e7wq9u1enr5lbpja" id="594">
+            <title>Why Rigetti&apos;s New Quantum Hybrid Cloud Service Is a Big Deal</title>
+          </bookmark>
+          <bookmark href="https://singularityhub.com/2018/08/12/a-student-took-down-one-of-quantum-computings-top-applications-now-what/#sm.00036cb881ek9e7wq9u1enr5lbpja" id="595">
+            <title>A Student Took Down One of Quantum Computing&apos;s Top Applications—Now What?</title>
+          </bookmark>
+          <bookmark href="https://ai.googleblog.com/2018/05/the-question-of-quantum-supremacy.html" id="596">
+            <title>Google AI Blog: The Question of Quantum Supremacy</title>
+          </bookmark>
+          <bookmark href="https://atos.net/en/blog/looking-quantum-hood-hardware-oriented-quantum-software-engineering-matters" id="597">
+            <title>Looking under the quantum hood: Why hardware-oriented quantum software engineering matters - Atos</title>
+          </bookmark>
+        </folder>
+      </folder>
+      <folder id="570">
+        <title>KB - Digital Marketing</title>
+        <bookmark href="https://whatsthebigdata.com/2016/03/21/digital-marketing-landscape-2016-87-growth/" id="584">
+          <title>Digital Marketing Landscape 2016, 87% Growth | What&apos;s The Big Data?</title>
+        </bookmark>
+        <bookmark href="https://www.amobee.com/" id="585">
+          <title>Amobee — Home</title>
+        </bookmark>
+        <bookmark href="https://tealium.com/" id="586">
+          <title>Tealium | Universal Data Hub and Enterprise Tag Management</title>
+        </bookmark>
+      </folder>
+      <bookmark href="https://www.amobee.com/" id="571">
+        <title>Amobee — Home</title>
+      </bookmark>
+      <bookmark href="https://whatsthebigdata.com/2016/03/21/digital-marketing-landscape-2016-87-growth/" id="572">
+        <title>Digital Marketing Landscape 2016, 87% Growth | What&apos;s The Big Data?</title>
+      </bookmark>
+      <bookmark href="https://essentia.one/" id="573">
+        <title>Essentia - Interoperations For The New Internet</title>
+      </bookmark>
+      <bookmark href="https://www.quantamagazine.org/how-network-math-can-help-you-make-friends-20180820/" id="574">
+        <title>How Network Math Can Help You Make Friends | Quanta Magazine</title>
+      </bookmark>
+      <bookmark href="https://tealium.com/" id="575">
+        <title>Tealium | Universal Data Hub and Enterprise Tag Management</title>
+      </bookmark>
+      <bookmark href="https://medium.com/@shandilya.p/what-has-revenue-employee-got-to-do-with-digital-business-model-2f60569f03fd" id="576">
+        <title>what has revenue/employee got to do with digital business model?</title>
+      </bookmark>
+      <bookmark href="https://medium.com/@matteozago/why-the-net-giants-are-worried-about-the-web-3-0-44b2d3620da5" id="577">
+        <title>Why the net giants are worried about the Web 3.0 – Matteo Gianpietro Zago – Medium</title>
+      </bookmark>
+      <bookmark href="https://medium.com/@matteozago/why-the-web-3-0-matters-and-you-should-know-about-it-a5851d63c949" id="578">
+        <title>Why the Web 3.0 Matters and you should know about it</title>
+      </bookmark>
+    </folder>
+    <bookmark href="https://dl.acm.org/doi/10.1145/3779312?__cf_chl_f_tk=bZ0oFlCovmTfAN50y5uXoTAH4CQp0SqlgLHGNGT10K0-1783069168-1.0.1.1-mj8N9T.Cc0mtFl5pCSqr8UW_z80jeHNrVB0O32o67cM" id="579">
+      <title>Redefining the Software Engineering Profession for AI | Communications of the ACM</title>
+    </bookmark>
+    <folder id="580">
+      <title>Industry - Commodities</title>
+      <bookmark href="https://www.storydoc.com/ff838dce887703ad296c89adc7b5e84e/dbf34ea7-fa47-4e85-91ab-59ba7624f806/6511489bb2ee80000be43729" id="587">
+        <title>Strategy Presentation</title>
+      </bookmark>
+      <bookmark href="https://www.reuters.com/article/idUSTRE79R4S2/" id="588">
+        <title>Corrected: Commodity Traders: The trillion dollar club | Reuters</title>
+      </bookmark>
+    </folder>
+  </folder>
+  <folder id="27">
+    <title>Archive</title>
+    <bookmark href="https://www.amobee.com/" id="93">
+      <title>Amobee — Home</title>
+    </bookmark>
+    <bookmark href="https://whatsthebigdata.com/2016/03/21/digital-marketing-landscape-2016-87-growth/" id="94">
+      <title>Digital Marketing Landscape 2016, 87% Growth | What&apos;s The Big Data?</title>
+    </bookmark>
+    <bookmark href="https://essentia.one/" id="95">
+      <title>Essentia - Interoperations For The New Internet</title>
+    </bookmark>
+    <bookmark href="https://www.quantamagazine.org/how-network-math-can-help-you-make-friends-20180820/" id="96">
+      <title>How Network Math Can Help You Make Friends | Quanta Magazine</title>
+    </bookmark>
+    <bookmark href="https://tealium.com/" id="97">
+      <title>Tealium | Universal Data Hub and Enterprise Tag Management</title>
+    </bookmark>
+    <bookmark href="https://medium.com/@shandilya.p/what-has-revenue-employee-got-to-do-with-digital-business-model-2f60569f03fd" id="98">
+      <title>what has revenue/employee got to do with digital business model?</title>
+    </bookmark>
+    <bookmark href="https://medium.com/@matteozago/why-the-net-giants-are-worried-about-the-web-3-0-44b2d3620da5" id="99">
+      <title>Why the net giants are worried about the Web 3.0 – Matteo Gianpietro Zago – Medium</title>
+    </bookmark>
+    <bookmark href="https://medium.com/@matteozago/why-the-web-3-0-matters-and-you-should-know-about-it-a5851d63c949" id="100">
+      <title>Why the Web 3.0 Matters and you should know about it</title>
+    </bookmark>
+  </folder>
+  <folder id="28">
+    <title>Featured</title>
+    <folder id="101">
+      <title>Blogs</title>
+      <bookmark href="https://www.antirez.com/latest/0" id="268">
+        <title>List of posts - &lt;antirez&gt;</title>
+      </bookmark>
+      <bookmark href="https://retireinprogress.com/" id="269">
+        <title>Retire In Progress</title>
+      </bookmark>
+    </folder>
+    <folder id="102">
+      <title>Masterpieces</title>
+      <bookmark href="https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights/technologys-generational-moment-with-generative-ai-a-cio-and-cto-guide?utm_medium=DSMN8&amp;utm_source=LinkedIn&amp;utm_user=14419235634748648" id="270">
+        <title>A CIO and CTO technology guide to generative AI | McKinsey</title>
+      </bookmark>
+      <bookmark href="https://webinar.gartner.com/689201/agenda/session/1539147" id="271">
+        <title>Agenda | AI Agents: The Next Big Thing in AI</title>
+      </bookmark>
+      <bookmark href="https://hbr.org/2023/02/how-microsoft-became-innovative-again" id="272">
+        <title>How Microsoft Became Innovative Again</title>
+      </bookmark>
+      <bookmark href="https://cheatsheetseries.owasp.org/index.html" id="273">
+        <title>Introduction - OWASP Cheat Sheet Series</title>
+      </bookmark>
+      <bookmark href="https://ntrs.nasa.gov/api/citations/20220012523/downloads/McClelland-Generative%20Design%20SPIE%202022.pdf" id="274">
+        <title>McClelland-Generative Design SPIE 2022.pdf</title>
+      </bookmark>
+      <bookmark href="https://www.confluent.io/blog/data-dichotomy-rethinking-the-way-we-treat-data-and-services/" id="275">
+        <title>Microservices: Rethinking the Way We Treat Data and Services | Confluent</title>
+      </bookmark>
+      <bookmark href="https://www.infoq.com/articles/what-software-architecture/" id="276">
+        <title>Software Architecture: It Might Not Be What You Think It Is</title>
+      </bookmark>
+      <bookmark href="https://blogs.microsoft.com/on-the-issues/2025/01/03/the-golden-opportunity-for-american-ai/" id="277">
+        <title>The Golden Opportunity for American AI - Microsoft On the Issues</title>
+      </bookmark>
+      <bookmark href="https://www.linkedin.com/feed/update/urn:li:activity:7135141262445199360/" id="278">
+        <title>Vittorio</title>
+      </bookmark>
+    </folder>
+    <bookmark href="https://db-engines.com/en/" id="103">
+      <title>DB-Engines - Knowledge Base of Relational and NoSQL Database Management Systems</title>
+    </bookmark>
+    <bookmark href="https://www.citigroup.com/global/insights/citigps" id="104">
+      <title>Global Investment Bank and Financial Services | Citi</title>
+    </bookmark>
+    <bookmark href="https://microsoft.myhbp.org/leadingedge/home" id="105">
+      <title>Home - LeadingEdge</title>
+    </bookmark>
+    <bookmark href="https://www.mckinsey.com/industries/industrials-and-electronics/our-insights" id="106">
+      <title>Industrials and Electronics Insights | McKinsey &amp; Company</title>
+    </bookmark>
+    <bookmark href="https://www.infoq.com/" id="107">
+      <title>InfoQ: Software Development News, Trends &amp; Best Practices</title>
+    </bookmark>
+    <bookmark href="https://itrevolution.com/" id="108">
+      <title>IT Revolution | Publishing, Events &amp; Research | Founded by Gene Kim</title>
+    </bookmark>
+    <bookmark href="https://www.gartner.com/myhomepage" id="109">
+      <title>My Gartner</title>
+    </bookmark>
+    <bookmark href="https://netflix.github.io/" id="110">
+      <title>Netflix Open Source Software Center</title>
+    </bookmark>
+    <bookmark href="https://netflixtechblog.com/" id="318">
+      <title>Netflix TechBlog</title>
+    </bookmark>
+    <bookmark href="https://dl.acm.org/doi/10.1145/3779312?__cf_chl_f_tk=bZ0oFlCovmTfAN50y5uXoTAH4CQp0SqlgLHGNGT10K0-1783069168-1.0.1.1-mj8N9T.Cc0mtFl5pCSqr8UW_z80jeHNrVB0O32o67cM" id="319">
+      <title>Redefining the Software Engineering Profession for AI | Communications of the ACM</title>
+    </bookmark>
+    <bookmark href="https://engineering.atspotify.com/" id="320">
+      <title>Spotify Engineering</title>
+    </bookmark>
+    <bookmark href="https://intelligence.weforum.org/" id="321">
+      <title>Strategic Intelligence</title>
+    </bookmark>
+    <bookmark href="https://publications.opengroup.org/" id="322">
+      <title>The Open Group Library</title>
+    </bookmark>
+    <bookmark href="https://www.thoughtworks.com/" id="323">
+      <title>Thoughtworks: A global technology consultancy | Thoughtworks</title>
+    </bookmark>
+    <bookmark href="https://eng.uber.com/" id="324">
+      <title>Uber Engineering Blog</title>
+    </bookmark>
+    <bookmark href="https://webinar.gartner.com/689201/agenda/session/1539147" id="325">
+      <title>Gartner - Agenda | AI Agents: The Next Big Thing in AI</title>
+    </bookmark>
+    <bookmark href="https://www.gartner.com/myhomepage" id="416">
+      <title>Gartner - My Gartner</title>
+    </bookmark>
+    <bookmark href="https://hbr.org/2023/02/how-microsoft-became-innovative-again" id="417">
+      <title>How Microsoft Became Innovative Again</title>
+    </bookmark>
+    <bookmark href="https://cheatsheetseries.owasp.org/index.html" id="418">
+      <title>Introduction - OWASP Cheat Sheet Series</title>
+    </bookmark>
+    <bookmark href="https://ntrs.nasa.gov/api/citations/20220012523/downloads/McClelland-Generative%20Design%20SPIE%202022.pdf" id="419">
+      <title>McClelland-Generative Design SPIE 2022.pdf</title>
+    </bookmark>
+    <bookmark href="https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights/technologys-generational-moment-with-generative-ai-a-cio-and-cto-guide?utm_medium=DSMN8&amp;utm_source=LinkedIn&amp;utm_user=14419235634748648" id="420">
+      <title>McKinsey - A CIO and CTO technology guide to generative AI</title>
+    </bookmark>
+    <bookmark href="https://www.mckinsey.com/industries/industrials-and-electronics/our-insights" id="421">
+      <title>McKinsey - Industrials and Electronics Insights</title>
+    </bookmark>
+    <bookmark href="https://www.confluent.io/blog/data-dichotomy-rethinking-the-way-we-treat-data-and-services/" id="422">
+      <title>Microservices: Rethinking the Way We Treat Data and Services | Confluent</title>
+    </bookmark>
+    <bookmark href="https://www.infoq.com/articles/what-software-architecture/" id="423">
+      <title>Software Architecture: It Might Not Be What You Think It Is</title>
+    </bookmark>
+    <bookmark href="https://blogs.microsoft.com/on-the-issues/2025/01/03/the-golden-opportunity-for-american-ai/" id="455">
+      <title>The Golden Opportunity for American AI - Microsoft On the Issues</title>
+    </bookmark>
+    <bookmark href="https://www.linkedin.com/feed/update/urn:li:activity:7135141262445199360/" id="456">
+      <title>Vittorio</title>
+    </bookmark>
+  </folder>
+  <folder id="326">
+    <title>Tools</title>
+    <bookmark href="https://search.slidegeeks.com/search?w=*" id="387">
+      <title>All Products - Slide Geeks</title>
+    </bookmark>
+    <bookmark href="https://unsplash.com/" id="388">
+      <title>Beautiful Free Images &amp; Pictures | Unsplash</title>
+    </bookmark>
+    <bookmark href="https://cloudshark.io/" id="389">
+      <title>CloudShark - Network Analysis Evolved | CloudShark: Network Analysis Evolved</title>
+    </bookmark>
+    <bookmark href="https://www.cloudshark.org/" id="390">
+      <title>CloudShark - The easiest way to analyze and share network capture files. | CloudShark</title>
+    </bookmark>
+    <bookmark href="https://www.slidegeeks.com/business/product/competition-concept01-powerpoint-icon-c" id="391">
+      <title>Competition Concept01 PowerPoint Icon C - PowerPoint Icons</title>
+    </bookmark>
+    <bookmark href="https://theslidequest.com/" id="392">
+      <title>Create Powerful Presentations, Easy! — Slidequest</title>
+    </bookmark>
+    <bookmark href="https://www.deepl.com/translator#de/en/Ich%20habe%20von%20Microsoft%20eine%20Anfrage%20erhalten%2C%20und%20zwar%20von%20der%20Abteilung%20Innovation%20zum%20Thema%20%C2%ABLab%20of%20future%C2%BB.%0A%0AMicrosoft%20ist%20mit%20verschiedenen%20unserer%20Kunden%20in%20Kontakt%2C%20um%20gr%C3%B6ssere%20Projekte%20umzusetzen%20und%20auch%0AGrundlagenforschung%20f%C3%BCr%20Automatisierung%20und%20Effizienzsteigerung%20im%20Labor%20zu%20machen.%0ADabei%20sind%20sie%20auch%20auf%20Probleme%20mit%20unseren%20Ger%C3%A4ten%20(v.a.%20der%20Software%20wie%20ich%20das%20verstanden%20habe)%20gestossen%2C%0Aund%20Microsoft%20hat%20v%C3%B6llig%20unverbindlich%20angeboten%2C%20diese%20Probleme%20mit%20uns%20zu%20diskutieren%20und%20L%C3%B6sungen%20zu%20erarbeiten%2C%0Aum%20uns%20wie%20auch%20unseren%20Partnern%20weiterzuhelfen.%20Ich%20sehe%20durchaus%20Potenzial%2C%20unsere%20Produkte%20besser%20zu%20machen%0Aund%20damit%20gem%C3%A4ss%20unsere%20Vision%20die%20Zukunft%20zu%20verbessern%2C%20aber%20auch%20k%C3%BCnftiges%20Business%20zu%20generieren.%0A%0AIch%20glaube%2C%20das%20ist%20etwas%20was%20am%20besten%20bei%20dir%20und%20deinem%20Team%20aufgehoben%20ist%2C%20darum%20schreibe%20ich%20dich%20direkt%20an.%0AFalls%20das%20falsch%20ist%20lasse%20es%20mich%20bitte%20wissen!%20Vartika%20Parikh%20von%20Microsoft%20w%C3%BCrde%20sich%20bei%20dir%20melden%20und%20den%20Kontakt%0Azur%20Spezialistin%20Araceli%20Beltr%C3%A1n%20Rodr%C3%ADguez%20%E2%80%93%20Manufacturing%20Senior%20Industry%20Advisor%2C%20Pharma%20%26%20Life%20Science%20von%20Microsoft%20vermitteln.%0A" id="393">
+      <title>DeepL Translate: The world&apos;s most accurate translator</title>
+    </bookmark>
+    <bookmark href="https://www.fiverr.com/v4/users/corradoi/orders/FO190C428243/activities" id="394">
+      <title>Fiverr / corradoi / Shopping / Status of your order No.FO190C428243</title>
+    </bookmark>
+    <bookmark href="https://www.opera.com/computer/features/free-vpn" id="395">
+      <title>Free VPN | Browser with built-in VPN | Download | Opera</title>
+    </bookmark>
+    <bookmark href="https://toolbox.googleapps.com/apps/main/" id="396">
+      <title>G Suite toolbox</title>
+    </bookmark>
+    <bookmark href="https://toolbox.googleapps.com/apps/main/" id="444">
+      <title>Google Admin Toolbox</title>
+    </bookmark>
+    <bookmark href="https://books.google.com/ngrams/graph?content=Sorry+if+I+bother+you%2CSorry+if+I+bothered+you%2CSorry+to+bother+you%2CSorry+if+I+am+bothering&amp;year_start=1800&amp;year_end=2000&amp;corpus=15&amp;smoothing=3&amp;share=&amp;direct_url=t1%3B%2CSorry%20if%20I%20bothered%20you%3B%2Cc0%3B.t1%3B%2CSorry%20to%20bother%20you%3B%2Cc0#t1%3B%2CSorry%20if%20I%20bothered%20you%3B%2Cc0%3B.t1%3B%2CSorry%20to%20bother%20you%3B%2Cc0" id="445">
+      <title>Google Ngram Viewer</title>
+    </bookmark>
+    <bookmark href="https://read.amazon.com/kindle-library" id="446">
+      <title>Kindle</title>
+    </bookmark>
+    <bookmark href="https://app.grammarly.com/" id="447">
+      <title>My Grammarly - Grammarly</title>
+    </bookmark>
+    <bookmark href="https://lastpass.com/?ac=1&amp;lpnorefresh=1" id="448">
+      <title>My LastPass Vault</title>
+    </bookmark>
+    <bookmark href="https://thenounproject.com/" id="449">
+      <title>Noun Project - Icons for Everything</title>
+    </bookmark>
+    <bookmark href="https://thenounproject.com/" id="450">
+      <title>Noun Project: Free Icons &amp; Stock Photos for Everything</title>
+    </bookmark>
+    <bookmark href="https://www.remove.bg/" id="451">
+      <title>Remove Background from Image for Free – remove.bg</title>
+    </bookmark>
+    <bookmark href="https://www.slidegeeks.com/business/product/technology-free-powerpoint-slide" id="452">
+      <title>Technology Free PowerPoint Slide - PowerPoint Templates</title>
+    </bookmark>
+    <bookmark href="http://whois.domaintools.com/" id="453">
+      <title>Whois Lookup, Domain Availability &amp; IP Search - DomainTools</title>
+    </bookmark>
+    <bookmark href="https://whois.domaintools.com/" id="469">
+      <title>Whois Lookup, Domain Availability &amp; IP Search - DomainTools</title>
+    </bookmark>
+    <bookmark href="http://www.yopmail.com/en/" id="470">
+      <title>YOPmail - Disposable Email Address</title>
+    </bookmark>
+    <bookmark href="http://www.yopmail.com/en/" id="471">
+      <title>YOPmail - Disposable Email Address</title>
+    </bookmark>
+    <bookmark href="https://emojipedia.org/" id="472">
+      <title>📙 Emojipedia — 😃 Home of Emoji Meanings 💁👌🎍😍</title>
+    </bookmark>
+    <bookmark href="https://toolbox.googleapps.com/apps/main/" id="473">
+      <title>Google Admin Toolbox</title>
+    </bookmark>
+    <bookmark href="https://thenounproject.com/" id="474">
+      <title>Noun Project - Icons for Everything</title>
+    </bookmark>
+  </folder>
+  <folder id="454">
+    <title>Business</title>
+  </folder>
+</folder>
+<folder id="4">
+  <title>Learnings</title>
+  <folder id="29">
+    <title>Motorboat &amp; Sailing</title>
+    <bookmark href="https://www.boatdriver.ch/e/e-learning" id="111">
+      <title>BoatDriver-Training | So learning for the exam is a breeze</title>
+    </bookmark>
+    <bookmark href="https://www.stentec.com/en/simulator/motorboat-simulator-en" id="112">
+      <title>Motorboat Simulator EN - Stentec Navigation</title>
+    </bookmark>
+    <bookmark href="https://dock-your-boat.sfinx-it.com/en/download" id="113">
+      <title>Dock your Boat 3D</title>
+    </bookmark>
+    <bookmark href="https://www.boatdriver.ch/i/online-boatdriver-teoria-natanti-a-motore-cat-a-natanti-a-vela-cat-d-dfie" id="114">
+      <title>Online: BoatDriver Teoria natanti a motore cat. A / natanti a vela cat. D (dfie)</title>
+    </bookmark>
+    <bookmark href="https://bootstheorie.ch/" id="115">
+      <title>App und Lehrmittel für die Bootsprüfung in der Schweiz</title>
+    </bookmark>
+    <bookmark href="https://opentelemetry.io/" id="116">
+      <title>OpenTelemetry</title>
+    </bookmark>
+    <bookmark href="https://www.youtube.com/channel/UC6nDLUbirOiDe9hUDgw83CQ" id="117">
+      <title>Maurizio Bragagnolo - YouTube</title>
+    </bookmark>
+  </folder>
+  <folder id="30">
+    <title>French</title>
+    <bookmark href="https://preply.com/it/blog/coniugazione-verbi-francese/" id="118">
+      <title>Coniugazione dei verbi in francese (+guida)</title>
+    </bookmark>
+    <bookmark href="https://www.coniugazione.it/francese/" id="119">
+      <title>Coniugazione verbi francesi - coniugazione francese</title>
+    </bookmark>
+    <bookmark href="https://www.italki.com/en/i/reft/AAABf6a/EccDHA/french?hl=en&amp;utm_medium=share_teacher&amp;utm_source=copylink_share" id="120">
+      <title>Let’s learn a language on italki</title>
+    </bookmark>
+  </folder>
+  <folder id="31">
+    <title>English</title>
+    <bookmark href="https://preply.com/it/imparare/inglese/speaking" id="121">
+      <title>Parlare inglese (speaking) - Impara l&apos;inglese online con Preply</title>
+    </bookmark>
+  </folder>
+  <folder id="32">
+    <title>Trading</title>
+    <bookmark href="https://www.interactivebrokers.com/campus/traders-academy/beginner-trading/" id="122">
+      <title>Beginner Level | IBKR Campus</title>
+    </bookmark>
+    <bookmark href="https://www.bing.com/videos/riverview/relatedvideo?q=interactive+brokers+training&amp;mid=902CB3EAF8898B945BE7902CB3EAF8898B945BE7&amp;FORM=VIRE" id="123">
+      <title>Bing Videos</title>
+    </bookmark>
+    <bookmark href="https://www.bing.com/videos/riverview/relatedvideo?q=interactive%20brokers%20training&amp;mid=841672E48893E4F77460841672E48893E4F77460&amp;ajaxhist=0" id="124">
+      <title>Bing Videos</title>
+    </bookmark>
+    <bookmark href="https://www.interactivebrokers.eu/campus/webinar-categories/webinars-aired/" id="125">
+      <title>Webinars Aired | IBKR Campus</title>
+    </bookmark>
+    <bookmark href="https://www.coursera.org/learn/equities-fundamentals" id="126">
+      <title>Fundamentals of Equities | Coursera</title>
+    </bookmark>
+    <bookmark href="https://www.investopedia.com/markets-news-4427704" id="127">
+      <title>Markets News</title>
+    </bookmark>
+  </folder>
+  <bookmark href="https://www.vox-institute.ch/eng/" id="33">
+    <title>Vox Institute – We improve performance in Speech communication</title>
+  </bookmark>
+</folder>
+<folder id="5">
+  <title>News</title>
+  <folder id="34">
+    <title>Investments</title>
+    <folder id="128">
+      <title>Review</title>
+      <bookmark href="https://www.marketedge.com/" id="279">
+        <title>MarketEdge - Find the right stock at the right time using finished technical analysis.</title>
+      </bookmark>
+      <bookmark href="https://www.tradingview.com/" id="280">
+        <title>Free Stock Charts, Stock Quotes and Trade Ideas — TradingView</title>
+      </bookmark>
+      <bookmark href="https://www.forexlive.com/" id="281">
+        <title>Forexlive | Forex News, Technical Analysis &amp; Trading Tools</title>
+      </bookmark>
+    </folder>
+    <folder id="129">
+      <title>Blogs</title>
+      <bookmark href="https://www.mustachianpost.com/blog/" id="282">
+        <title>Mustachian Post Blog (aka Marc Pittet) #FIRE #frugalism</title>
+      </bookmark>
+      <bookmark href="https://thepoorswiss.com/" id="283">
+        <title>Home - The Poor Swiss</title>
+      </bookmark>
+    </folder>
+    <folder id="130">
+      <title>Radar</title>
+      <bookmark href="https://stocktwits.com/" id="284">
+        <title>Stocktwits - The largest community for investors and traders</title>
+      </bookmark>
+    </folder>
+    <bookmark href="https://www.interactivebrokers.co.uk/portal/?loginType=1&amp;action=40#/" id="131">
+      <title>Client Portal</title>
+    </bookmark>
+    <bookmark href="https://www.barrons.com/" id="132">
+      <title>Barron&apos;s | Financial and Investment News</title>
+    </bookmark>
+    <bookmark href="https://www.marketwatch.com/" id="133">
+      <title>MarketWatch: Stock Market News - Financial News - MarketWatch</title>
+    </bookmark>
+  </folder>
+  <folder id="35">
+    <title>Business</title>
+    <bookmark href="https://www.ft.com/" id="134">
+      <title>Financial Times</title>
+    </bookmark>
+    <bookmark href="https://www.bilan.ch/" id="135">
+      <title>Bilan | La référence suisse de l’économie depuis plus de 30 ans</title>
+    </bookmark>
+    <bookmark href="https://www.monde-economique.ch/" id="136">
+      <title>Le Monde Économique - Magazine Suisse des chefs d&apos;entreprise et décideurs</title>
+    </bookmark>
+    <bookmark href="http://hbr.com/" id="137">
+      <title>Financial Times</title>
+    </bookmark>
+    <bookmark href="https://www.wsj.com/?msclkid=0281cbe9502e122ba3d1accf7766372f&amp;utm_source=bing&amp;utm_medium=cpc&amp;utm_campaign=INTL%20-%20EMEA%20-%20Acquisition%20-%20DR%20-%20Search%20-%20Brand%20-%20Europe%20%E2%82%AC%20(Bing)&amp;utm_term=wall%20street%20journal&amp;utm_content=Brand%20-%20Exact&amp;dclid=CjgKEAjwm5e5BhDej4nv_PXSjikSJAB9FHdtsfD7kTuZLwMAZr_HoDiMtek8tfcHUEOGh8qgiu2wc_D_BwE" id="138">
+      <title>The Wall Street Journal - Breaking News, Business, Financial &amp; Economic News, World News and Video</title>
+    </bookmark>
+  </folder>
+  <bookmark href="https://www.thelocal.ch/" id="36">
+    <title>The Local – Switzerland’s News in English</title>
+  </bookmark>
+  <bookmark href="https://www.nzz.ch/" id="37">
+    <title>NZZ – Neue Zürcher Zeitung | Aktuelle News, Hintergründe &amp; mehr</title>
+  </bookmark>
+  <bookmark href="https://www.swissinfo.ch/eng" id="38">
+    <title>Front Page - SWI swissinfo.ch</title>
+  </bookmark>
+  <bookmark href="https://www.lematin.ch/" id="39">
+    <title>Le Matin: toute l&apos;actualité en Suisse et dans le monde</title>
+  </bookmark>
+  <bookmark href="https://abo-digital.tdg.ch/checkout/classic-euro?_ptid=%7Bkpdx%7DAAAA5f5GtVDw1goKRjNKZVBEOHBwdRIQbDV5azAwMWRyaWl4ODRjMhoMRVhUMDQyWVRQUUVQIiUxODA3ZXE4MGVvLTAwMDAzMGhkdTIyNGN2M2VyY2tkc3ZrajFjKhZzaG93T2ZmZXJDRFNQOTRaUUw0QTc5MAE6DE9UM0w5WVZJODFPNFJLdi0yMDIyLTA3LTIzLTE3LTAwLTAwLTA1NC1mTjNFOEQyZXZGamtrcmhPLWJkN2IwODFhMDcyZjRkN2NlMjI5Y2U4NjU0OTVhYzg3Wgw2Ni4yNDkuNzcuOTJiA21iYmiR8_eWBnABeAw&amp;tpcc=40617-090-08-105.1&amp;gclid=Cj0KCQiA6LyfBhC3ARIsAG4gkF9emFWUge4Gcw44gy8q4DPH7vPezP7l4eUg0OtLEf77xP5LDlHGPokaAsXTEALw_wcB" id="40">
+    <title>Abonnements Tribune de Genève - Tous les abonnements en un coup d&apos;oeil</title>
+  </bookmark>
+  <bookmark href="https://agefi.com/" id="41">
+    <title>L&apos;information suisse politique, économique et financière | Agefi.com</title>
+  </bookmark>
+  <bookmark href="https://online.stanford.edu/explore?type=All&amp;topics%5B1043%5D=1043&amp;topics%5B1050%5D=1050&amp;topics%5B1048%5D=1048&amp;topics%5B1072%5D=1072&amp;topics%5B1045%5D=1045&amp;topics%5B1042%5D=1042&amp;topics%5B1046%5D=1046&amp;topics%5B1044%5D=1044&amp;topics%5B1055%5D=1055&amp;topics%5B1071%5D=1071&amp;free_or_paid%5Bfree%5D=free&amp;filter%5B0%5D=free_or_paid%3Afree&amp;filter%5B1%5D=topic%3A1042&amp;filter%5B2%5D=topic%3A1043&amp;filter%5B3%5D=topic%3A1045&amp;filter%5B4%5D=topic%3A1046&amp;items_per_page=12&amp;keywords=" id="42">
+    <title>Explore | Stanford Online</title>
+  </bookmark>
+  <bookmark href="https://www.tdg.ch/" id="43">
+    <title>Tribune de Genève | l’actualité de Genève, de la Suisse et du monde</title>
+  </bookmark>
+</folder>
+<folder id="598">
+  <title>CH</title>
+  <bookmark href="https://www.vd.ch/prestation/deposer-des-pieces-justificatives-fiscales-sur-demande-de-lautorite-fiscale/#0" id="599">
+    <title>Déposer des pièces justificatives fiscales sur demande de l&apos;autorité fiscale | État de Vaud</title>
+  </bookmark>
+  <bookmark href="https://prestations.vd.ch/pub/101660/" id="600">
+    <title>Remplir ma déclaration d&apos;impôt 2025 avec la prestation VaudTax pour les individus (personnes physiques)</title>
+  </bookmark>
+</folder>
+<folder id="601">
+  <title>AGW</title>
+  <bookmark href="https://www.sdx.com/news/benvenuta-lugano/" id="602">
+    <title>Benvenuta Lugano! The city of Lugano issues its first native digital bond on SDX with ZKB as Sole Lead Manager</title>
+  </bookmark>
+  <bookmark href="https://ec.europa.eu/eusurvey/runner/ApplicationformTDWAIforfutureEnergyandSustainability" id="603">
+    <title>EUSurvey - Survey</title>
+  </bookmark>
+</folder>
+<folder id="604">
+  <title>Leonardo</title>
+  <folder id="605">
+    <title>Coaching</title>
+    <bookmark href="https://www.mymagicmomentrossetworkshops.com/" id="610">
+      <title>Emotion Resilience &amp; Positive Parenting | Rosset Workshops | Lausanne</title>
+    </bookmark>
+    <bookmark href="https://fit4school.ch/en/tariffs/" id="611">
+      <title>fit4school learning and coaching center | rates and prices</title>
+    </bookmark>
+    <bookmark href="https://www.shyandmighty.com/" id="612">
+      <title>Shyness Expert | overcome shyness &quot;www.shyandmighty.com&quot;</title>
+    </bookmark>
+    <bookmark href="https://www.soha-coaching.ch/" id="613">
+      <title>sOHa | Coaching for Children &amp; Adolescents, Mental Coaching for Sports &amp; Performance, Learning Support for Children &amp; Adolescents | Mittlere Bahnhofstrasse 10, 8853 Lachen, Switzerland</title>
+    </bookmark>
+    <bookmark href="https://psykids.ch/en/children/coaching-children-families" id="614">
+      <title>Coaching - PsYkids</title>
+    </bookmark>
+  </folder>
+  <folder id="606">
+    <title>School</title>
+    <bookmark href="https://e041401z.index-education.net/pronote/parent.html" id="615">
+      <title>École Mont-Olivet - PRONOTE - Espace Parents - Page d&apos;accueil</title>
+    </bookmark>
+    <bookmark href="https://www.biceps.ch/" id="616">
+      <title>Bienvenue sur Biceps.ch - BICEPS - le soutien scolaire</title>
+    </bookmark>
+    <bookmark href="https://www.avenues.org/about/mission" id="617">
+      <title>Avenues | Mission</title>
+    </bookmark>
+  </folder>
+  <folder id="607">
+    <title>RC</title>
+    <bookmark href="https://bclc.ch/" id="618">
+      <title>Buggy Club de La Côte</title>
+    </bookmark>
+    <bookmark href="https://www.hosim.com/" id="619">
+      <title>Hosim RC Car Monster Truck Radio Remote Control Car RC Boats</title>
+    </bookmark>
+    <bookmark href="https://heyzine.com/flip-book/b93fec1003.html#page/1" id="620">
+      <title>rc car manual for hosim x07 x07w x08 | PDF to Flipbook</title>
+    </bookmark>
+    <bookmark href="https://bmcv.ch/" id="621">
+      <title>Buggy Model Club de Vernier – Votre rendez-vous RC à Genève</title>
+    </bookmark>
+    <bookmark href="https://www.mkracing.eu/products-by-manufacturers-en-2787/hrc-racing-en-5540/all-hrc-racing-parts-en-5612/" id="622">
+      <title>All HRC Racing Parts in MK Racing RC Car Shop - MK Racing RC Car Shop</title>
+    </bookmark>
+    <bookmark href="https://planet-rc.ch/hrc-neoxx-1-10-xl-4wd-truck-scrapper-v2-rot-schwarz-brushless-rtr-en/?srsltid=AfmBOoq8_STn3tNOvYL-WGEPjrZKG-DGePmHy31BZyNPSw8Pk5lKb2kH" id="623">
+      <title>HRC NEOXX 1/10 XL 4WD Truck Scrapper V2 Red-Black Brushless RTR1</title>
+    </bookmark>
+    <bookmark href="https://www.technic-hobby.com/en/" id="624">
+      <title>Technic Hobby</title>
+    </bookmark>
+  </folder>
+  <folder id="608">
+    <title>Development</title>
+    <bookmark href="https://www.nostrofiglio.it/bambino/lo-sviluppo-del-bambino-tra-i-nove-e-gli-undici-anni" id="625">
+      <title>Bambini tra i nove e gli undici anni: lo sviluppo - Nostrofiglio.it</title>
+    </bookmark>
+    <bookmark href="https://www.nostrofiglio.it/bambino/lo-sviluppo-del-bambino-tra-sei-e-otto-anni" id="626">
+      <title>Bambini tra sei e otto anni: lo sviluppo - Nostrofiglio.it</title>
+    </bookmark>
+    <bookmark href="https://onraisingbilingualchildren.com/" id="627">
+      <title>on raising bilingual children</title>
+    </bookmark>
+    <bookmark href="https://www.understood.org/en/articles/10-ways-to-help-shy-children-self-advocate" id="628">
+      <title>10 ways to help shy kids speak up for what they need</title>
+    </bookmark>
+    <bookmark href="https://s3.savethechildren.it/public/files/uploads/pubblicazioni/guida-pratica-alla-genitorialita-positiva-come-costruire-un-buon-rapporto-genitori-figli.pdf" id="629">
+      <title>Stampare - Layout 1</title>
+    </bookmark>
+  </folder>
+  <bookmark href="https://www.hrcracing.net/home.php" id="609">
+    <title>HRC Racing</title>
+  </bookmark>
+</folder>
+<folder id="630">
+  <title>Leisure</title>
+  <folder id="631">
+    <title>Travel &amp; Gourmet</title>
+    <bookmark href="https://padulafood.ch/fr/" id="635">
+      <title>Produits alimentaires italiens - Padula Food</title>
+    </bookmark>
+    <bookmark href="https://vivalafocaccia.com/ricette/video-ricetta-focaccia-genovese-morbida/" id="636">
+      <title>Video Ricetta Focaccia Genovese Morbida - VivaLaFocaccia</title>
+    </bookmark>
+    <bookmark href="https://www.bing.com/videos/riverview/relatedvideo?q=vivalafocaccia+stracchino&amp;mid=94A578503AEAE817823C94A578503AEAE817823C&amp;FORM=VIRE" id="637">
+      <title>Bing Videos</title>
+    </bookmark>
+    <bookmark href="https://www.youtube.com/watch?v=dq_MVy1FutU&amp;t=5s" id="638">
+      <title>GENOESE FOCACCIA by Ezio Rocchi PERFECT ORIGINAL RECIPE - YouTube</title>
+    </bookmark>
+    <bookmark href="https://vivalafocaccia.com/ricette/la-ricetta-della-focaccia-col-formaggio/" id="639">
+      <title>La Ricetta della Focaccia col Formaggio - Le Ricette di VivaLaFocaccia</title>
+    </bookmark>
+    <bookmark href="https://vivalafocaccia.com/ricetta/la-focaccia-col-formaggio-di-recco-cotta-nel-forno-a-gas-da-esterno-alfa-one/" id="640">
+      <title>La Focaccia col Formaggio di Recco cotta nel forno a gas da esterno Alfa One - VivaLaFocaccia</title>
+    </bookmark>
+    <bookmark href="https://www.youtube.com/watch?v=zhjufashMj4" id="641">
+      <title>Focaccia di Recco: the original recipe with Federico Bisso and Ivano Ricchebono - YouTube</title>
+    </bookmark>
+  </folder>
+  <folder id="632">
+    <title>RetroGame</title>
+    <bookmark href="https://www.planetemu.net/roms/mame-roms" id="642">
+      <title>ROMs MAME - MAME - ROMs - Planet Emulation</title>
+    </bookmark>
+    <folder id="643">
+      <title>C64</title>
+    </folder>
+    <folder id="644">
+      <title>Intellivision</title>
+    </folder>
+    <folder id="645">
+      <title>Amiga</title>
+      <bookmark href="https://www.lemonamiga.com/" id="655">
+        <title>Lemon Amiga - Games, Download, Emulator, Cheats &amp; Forum</title>
+      </bookmark>
+    </folder>
+    <bookmark href="https://www.mamedev.org/" id="646">
+      <title>MAMEdev.org | Home of The MAME Project</title>
+    </bookmark>
+    <bookmark href="https://fs-uae.net/" id="647">
+      <title>FS-UAE Amiga Emulator</title>
+    </bookmark>
+    <bookmark href="https://www.nintendo.ch/fr/Nintendo-eShop/Nintendo-eShop-1806894.html" id="648">
+      <title>Nintendo eShop | Nintendo</title>
+    </bookmark>
+    <bookmark href="https://edgeemu.net/browse-amiga-F.htm" id="649">
+      <title>edge|emulation | download Commodore Amiga ROMs | F</title>
+    </bookmark>
+    <bookmark href="https://retrocampus.com/category/retrocampus/documentazione/" id="650">
+      <title>Documentazione | RetroCampus</title>
+    </bookmark>
+    <bookmark href="https://www.arcadestory.it/" id="651">
+      <title>Home IT - Arcade Story</title>
+    </bookmark>
+  </folder>
+  <folder id="633">
+    <title>Lego</title>
+    <bookmark href="https://www.bricklink.com/v2/main.page" id="652">
+      <title>BrickLink - Buy and sell LEGO Parts, Sets and Minifigures</title>
+    </bookmark>
+    <bookmark href="https://worldbricks.com/en/lego-instructions-year/1980/1980/lego-set/8860-auto-chassis.html" id="653">
+      <title>View LEGO® instruction 8860 Auto Chassis - LEGO instructions and catalogs library</title>
+    </bookmark>
+  </folder>
+  <folder id="634">
+    <title>Brewer</title>
+    <bookmark href="https://www.northernbrewer.com/" id="654">
+      <title>Northern Brewer Home Brew Supplies</title>
+    </bookmark>
+  </folder>
+</folder>
+<folder id="656">
+  <title>Archive</title>
+  <folder id="657">
+    <title>Personal - Pics</title>
+    <bookmark href="http://cid-d19a4fdcfca5fffd.photos.live.com/play.aspx/CANNELLE%20-%20Seychelles%2011-20%20marzo%202011?Bsrc=EMSHOO&amp;Bpub=SN.Notifications" id="659">
+      <title>CANNELLE - Seychelles 11-20 marzo 2011 - Windows Live</title>
+    </bookmark>
+    <bookmark href="https://picasaweb.google.com/ivanemarisa/MatrimonioJuliaPatrizio#" id="660">
+      <title>Matrimonio Julia &amp; Patrizio - ivanemarisa - Picasa Web Albums</title>
+    </bookmark>
+    <bookmark href="https://picasaweb.google.com/Ivan.Capponi/SbaragliStagEvent?feat=email#" id="661">
+      <title>Sbaragli stag Event - Ivan - Picasa Web Albums</title>
+    </bookmark>
+  </folder>
+  <folder id="658">
+    <title>Mamma</title>
+    <folder id="662">
+      <title>Residenze per Anziani</title>
+    </folder>
+    <folder id="663">
+      <title>Villasanta - Servizi Sociali </title>
+      <bookmark href="https://vivereover.it/chi-siamo/" id="669">
+        <title>Chi Siamo | Gruppo Vivere Over</title>
+      </bookmark>
+      <bookmark href="http://www.comune.villasanta.mb.it/servizi/procedimenti/ricerca_fase03.aspx?ID=2736" id="670">
+        <title>CENTRO DIURNO ANZIANI - COMUNE DI VILLASANTA (MB)</title>
+      </bookmark>
+      <bookmark href="https://www.cooplamanoamica.it/" id="671">
+        <title>Cooperativa Sociale La mano amica |</title>
+      </bookmark>
+      <bookmark href="https://www.aesdomicilio.com/badante-ad-ore/Villasanta/" id="672">
+        <title>Badante ad ore Villasanta - Servizio di Assistenza anziani a domicilio</title>
+      </bookmark>
+      <bookmark href="https://www.comune.monza.it/it/aree-tematiche/Sociale-e-Welfare/Anziani-e-Disabili/Sportello-Volontaria-Giurisdizione/" id="673">
+        <title>Sportello Volontaria Giurisdizione | Comune di Monza</title>
+      </bookmark>
+      <bookmark href="https://www.ats-brianza.it/it/anziani/1659-anziani-misura-rsa-aperta.html" id="674">
+        <title>Misura RSA Aperta</title>
+      </bookmark>
+      <bookmark href="http://www.comune.villasanta.mb.it/servizi/Menu/dinamica.aspx?idSezione=40300&amp;idArea=33318&amp;idCat=33271&amp;ID=30644&amp;TipoElemento=categoria#:~:text=Si%20pu%C3%B2%20chiedere%20un%20appuntamento%20contattando%20il%20Servizio,nei%20limiti%20delle%20disponabilit%C3%A0%20orarie%20del%20personale%20dedicato." id="675">
+        <title>Servizio Assistenza Domiciliare - COMUNE DI VILLASANTA (MB)</title>
+      </bookmark>
+      <bookmark href="https://www.vd.ch/themes/etat-droit-finances/impots" id="676">
+        <title>depo</title>
+      </bookmark>
+    </folder>
+    <folder id="664">
+      <title>Servizi Digitali</title>
+      <bookmark href="https://posteid.poste.it/" id="677">
+        <title>PosteID abilitato a SPID</title>
+      </bookmark>
+      <bookmark href="https://www.fascicolosanitario.regione.lombardia.it/" id="678">
+        <title>HomePage - Fascicolo Sanitario Elettronico</title>
+      </bookmark>
+      <bookmark href="https://idpcwrapper.crs.lombardia.it/PublisherMetadata/SSOService" id="679">
+        <title>IdPC Regione Lombardia - Selezione modalita&apos; di autenticazione</title>
+      </bookmark>
+    </folder>
+    <bookmark href="https://posteid.poste.it/" id="665">
+      <title>PosteID abilitato a SPID</title>
+    </bookmark>
+    <bookmark href="https://www.fascicolosanitario.regione.lombardia.it/" id="666">
+      <title>HomePage - Fascicolo Sanitario Elettronico</title>
+    </bookmark>
+    <bookmark href="https://idpcwrapper.crs.lombardia.it/PublisherMetadata/SSOService" id="667">
+      <title>IdPC Regione Lombardia - Selezione modalita&apos; di autenticazione</title>
+    </bookmark>
+    <bookmark href="https://vivereover.it/chi-siamo/" id="668">
+      <title>Chi Siamo | Gruppo Vivere Over</title>
+    </bookmark>
+  </folder>
+</folder>
+<bookmark href="https://loop.cloud.microsoft/p/eyJ3Ijp7InUiOiJodHRwczovL2hvbWUubWljcm9zb2Z0cGVyc29uYWxjb250ZW50LmNvbS8_bmF2PWN6MGxNa1ltWkQxaUlWZHdTazlCVkZaQmEwVkRaM2hPZEhKTVRHbElaMlJYWlZWdFVuVm1MVTVFZFZkUGVYVnNka3RET1ROcGJHOVpRamh5U1VKUlNqVk1XR0ZLTUdwYWIwa21aajB3TVVGT1QxZFNRVWhIVERKTlJUSkpUbHBFUWtOTFMwVkVSMHRLTjFWU1VUZGFKbU05Sm1ac2RXbGtQVEUlM0QiLCJyIjpmYWxzZX0sInAiOnsidSI6Imh0dHBzOi8vaG9tZS5taWNyb3NvZnRwZXJzb25hbGNvbnRlbnQuY29tLzpmbDovci9jb250ZW50c3RvcmFnZS9DU1BfMDE0ZTkyNWEtNDAzNS00MDkwLWEwYzQtZGI2YjJjYjg4NzgxL0RvY3VtZW50JTIwTGlicmFyeS9Mb29wQXBwRGF0YS9VbnRpdGxlZC5sb29wP2Q9d2M4MWU2OTNhMWI2YzQ5NTE5MTY5ZmI4YTkyMmU4NzNlJmNzZj0xJndlYj0xJm5hdj1jejBsTWtaamIyNTBaVzUwYzNSdmNtRm5aU1V5UmtOVFVGOHdNVFJsT1RJMVlTMDBNRE0xTFRRd09UQXRZVEJqTkMxa1lqWmlNbU5pT0RnM09ERW1aRDFpSVZkd1NrOUJWRlpCYTBWRFozaE9kSEpNVEdsSVoyUlhaVlZ0VW5WbUxVNUVkVmRQZVhWc2RrdERPVE5wYkc5WlFqaHlTVUpSU2pWTVdHRktNR3BhYjBrbVpqMHdNVUZPVDFkU1FVSXlUa1ZRVFZFelFUTkxSa1ZhUXpKUU0xSkxTa00xUWxvMkptTTlKVEpHSm1ac2RXbGtQVEVtWVQxTWIyOXdRWEJ3Sm5BOUpUUXdabXgxYVdSNEpUSkdiRzl2Y0Mxd1lXZGxMV052Ym5SaGFXNWxjaVo0UFNVM1FpVXlNbmNsTWpJbE0wRWxNakpVTUZKVVZVaDRiMkl5TVd4TWJURndXVE5LZG1NeU9XMWtTRUpzWTI1T2RtSnRSbk5aTWpsMVpFZFdkV1JETldwaU1qRTRXV2xHV0dORmNGQlJWbEpYVVZkMFJsRXlaRFJVYmxKNVZFVjRjRk5IWkd0V01sWldZbFpLTVZwcE1VOVNTRlpZVkROc01XSklXa3hSZW10NllWZDRkbGRWU1RSamEyeERWVlZ2TVZSR2FHaFRha0p4VjIwNVNtWkVRWGhSVlRWUVZqRktRbE5GWkUxTmF6RkdUV3RzVDFkclVrTlJNSFJNVWxWU1NGTXdiek5XVmtwU1RqRnZKVE5FSlRJeUpUSkRKVEl5YVNVeU1pVXpRU1V5TWpjMlpURTVZakV6TFRrd04yVXROR1l3TkMwNVpqVXlMV0V3TURFMVl6WXdOalUxWlNVeU1pVTNSQSUzRCUzRCIsInIiOmZhbHNlfSwiaSI6eyJpIjoiNzZlMTliMTMtOTA3ZS00ZjA0LTlmNTItYTAwMTVjNjA2NTVlIn19" id="680">
+  <title>ePlanner</title>
+</bookmark>
+<bookmark href="https://mail.yahoo.com/d/folders/1?.intl=uk&amp;.lang=en-GB" id="681">
+  <title>Yahoo</title>
+</bookmark>
+<bookmark href="https://read.amazon.com/notebook?ref_=kcr_notebook_lib&amp;language=en-US" id="682">
+  <title>Kindle: Your Notes and Highlights</title>
+</bookmark>
+<bookmark href="https://github.com/Forgis-Labs" id="683">
+  <title>Forgis Labs</title>
+</bookmark>
+</xbel>
