@@ -50,6 +50,9 @@
   <bookmark href="https://education.minecraft.net/en-us/resources/science" id="13">
     <title>Minecraft Science Kit | Minecraft Education</title>
   </bookmark>
+  <bookmark href="https://www.vox-institute.ch/eng/" id="33">
+    <title>Vox Institute – We improve performance in Speech communication</title>
+  </bookmark>
 </folder>
 <folder id="2">
   <title>Tools</title>
@@ -58,9 +61,6 @@
   </bookmark>
   <bookmark href="https://picsart.com/" id="17">
     <title>Picsart: The AI Creative Platform</title>
-  </bookmark>
-  <bookmark href="https://gemini.google.com/app" id="18">
-    <title>Google Gemini</title>
   </bookmark>
 </folder>
 <folder id="3">
@@ -1700,9 +1700,6 @@
       <title>Markets News</title>
     </bookmark>
   </folder>
-  <bookmark href="https://www.vox-institute.ch/eng/" id="33">
-    <title>Vox Institute – We improve performance in Speech communication</title>
-  </bookmark>
 </folder>
 <folder id="5">
   <title>News</title>
