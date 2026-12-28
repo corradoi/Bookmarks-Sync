@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :684: for Floccus bookmark sync browser extension -->
+<!--- highestId :685: for Floccus bookmark sync browser extension -->
 
 <folder id="1">
   <title>Backlog</title>
@@ -1823,23 +1823,26 @@
       <title>HRC Racing</title>
     </bookmark>
   </folder>
-  <folder id="608">
-    <title>Development</title>
-    <bookmark href="https://www.nostrofiglio.it/bambino/lo-sviluppo-del-bambino-tra-i-nove-e-gli-undici-anni" id="625">
-      <title>Bambini tra i nove e gli undici anni: lo sviluppo - Nostrofiglio.it</title>
-    </bookmark>
-    <bookmark href="https://www.nostrofiglio.it/bambino/lo-sviluppo-del-bambino-tra-sei-e-otto-anni" id="626">
-      <title>Bambini tra sei e otto anni: lo sviluppo - Nostrofiglio.it</title>
-    </bookmark>
-    <bookmark href="https://onraisingbilingualchildren.com/" id="627">
-      <title>on raising bilingual children</title>
-    </bookmark>
-    <bookmark href="https://www.understood.org/en/articles/10-ways-to-help-shy-children-self-advocate" id="628">
-      <title>10 ways to help shy kids speak up for what they need</title>
-    </bookmark>
-    <bookmark href="https://s3.savethechildren.it/public/files/uploads/pubblicazioni/guida-pratica-alla-genitorialita-positiva-come-costruire-un-buon-rapporto-genitori-figli.pdf" id="629">
-      <title>Stampare - Layout 1</title>
-    </bookmark>
+  <folder id="685">
+    <title>Archived</title>
+    <folder id="608">
+      <title>Development</title>
+      <bookmark href="https://www.nostrofiglio.it/bambino/lo-sviluppo-del-bambino-tra-i-nove-e-gli-undici-anni" id="625">
+        <title>Bambini tra i nove e gli undici anni: lo sviluppo - Nostrofiglio.it</title>
+      </bookmark>
+      <bookmark href="https://www.nostrofiglio.it/bambino/lo-sviluppo-del-bambino-tra-sei-e-otto-anni" id="626">
+        <title>Bambini tra sei e otto anni: lo sviluppo - Nostrofiglio.it</title>
+      </bookmark>
+      <bookmark href="https://onraisingbilingualchildren.com/" id="627">
+        <title>on raising bilingual children</title>
+      </bookmark>
+      <bookmark href="https://www.understood.org/en/articles/10-ways-to-help-shy-children-self-advocate" id="628">
+        <title>10 ways to help shy kids speak up for what they need</title>
+      </bookmark>
+      <bookmark href="https://s3.savethechildren.it/public/files/uploads/pubblicazioni/guida-pratica-alla-genitorialita-positiva-come-costruire-un-buon-rapporto-genitori-figli.pdf" id="629">
+        <title>Stampare - Layout 1</title>
+      </bookmark>
+    </folder>
   </folder>
 </folder>
 <folder id="630">
