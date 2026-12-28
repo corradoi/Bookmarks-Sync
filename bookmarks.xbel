@@ -53,6 +53,51 @@
   <bookmark href="https://www.vox-institute.ch/eng/" id="33">
     <title>Vox Institute – We improve performance in Speech communication</title>
   </bookmark>
+  <folder id="4">
+    <title>Learnings</title>
+    <folder id="29">
+      <title>Motorboat &amp; Sailing</title>
+      <bookmark href="https://www.boatdriver.ch/e/e-learning" id="111">
+        <title>BoatDriver-Training | So learning for the exam is a breeze</title>
+      </bookmark>
+      <bookmark href="https://www.stentec.com/en/simulator/motorboat-simulator-en" id="112">
+        <title>Motorboat Simulator EN - Stentec Navigation</title>
+      </bookmark>
+      <bookmark href="https://dock-your-boat.sfinx-it.com/en/download" id="113">
+        <title>Dock your Boat 3D</title>
+      </bookmark>
+      <bookmark href="https://www.boatdriver.ch/i/online-boatdriver-teoria-natanti-a-motore-cat-a-natanti-a-vela-cat-d-dfie" id="114">
+        <title>Online: BoatDriver Teoria natanti a motore cat. A / natanti a vela cat. D (dfie)</title>
+      </bookmark>
+      <bookmark href="https://bootstheorie.ch/" id="115">
+        <title>App und Lehrmittel für die Bootsprüfung in der Schweiz</title>
+      </bookmark>
+      <bookmark href="https://opentelemetry.io/" id="116">
+        <title>OpenTelemetry</title>
+      </bookmark>
+      <bookmark href="https://www.youtube.com/channel/UC6nDLUbirOiDe9hUDgw83CQ" id="117">
+        <title>Maurizio Bragagnolo - YouTube</title>
+      </bookmark>
+    </folder>
+    <folder id="30">
+      <title>French</title>
+      <bookmark href="https://preply.com/it/blog/coniugazione-verbi-francese/" id="118">
+        <title>Coniugazione dei verbi in francese (+guida)</title>
+      </bookmark>
+      <bookmark href="https://www.coniugazione.it/francese/" id="119">
+        <title>Coniugazione verbi francesi - coniugazione francese</title>
+      </bookmark>
+      <bookmark href="https://www.italki.com/en/i/reft/AAABf6a/EccDHA/french?hl=en&amp;utm_medium=share_teacher&amp;utm_source=copylink_share" id="120">
+        <title>Let’s learn a language on italki</title>
+      </bookmark>
+    </folder>
+    <folder id="31">
+      <title>English</title>
+      <bookmark href="https://preply.com/it/imparare/inglese/speaking" id="121">
+        <title>Parlare inglese (speaking) - Impara l&apos;inglese online con Preply</title>
+      </bookmark>
+    </folder>
+  </folder>
 </folder>
 <folder id="2">
   <title>Tools</title>
@@ -1633,72 +1678,6 @@
   </folder>
   <folder id="454">
     <title>Business</title>
-  </folder>
-</folder>
-<folder id="4">
-  <title>Learnings</title>
-  <folder id="29">
-    <title>Motorboat &amp; Sailing</title>
-    <bookmark href="https://www.boatdriver.ch/e/e-learning" id="111">
-      <title>BoatDriver-Training | So learning for the exam is a breeze</title>
-    </bookmark>
-    <bookmark href="https://www.stentec.com/en/simulator/motorboat-simulator-en" id="112">
-      <title>Motorboat Simulator EN - Stentec Navigation</title>
-    </bookmark>
-    <bookmark href="https://dock-your-boat.sfinx-it.com/en/download" id="113">
-      <title>Dock your Boat 3D</title>
-    </bookmark>
-    <bookmark href="https://www.boatdriver.ch/i/online-boatdriver-teoria-natanti-a-motore-cat-a-natanti-a-vela-cat-d-dfie" id="114">
-      <title>Online: BoatDriver Teoria natanti a motore cat. A / natanti a vela cat. D (dfie)</title>
-    </bookmark>
-    <bookmark href="https://bootstheorie.ch/" id="115">
-      <title>App und Lehrmittel für die Bootsprüfung in der Schweiz</title>
-    </bookmark>
-    <bookmark href="https://opentelemetry.io/" id="116">
-      <title>OpenTelemetry</title>
-    </bookmark>
-    <bookmark href="https://www.youtube.com/channel/UC6nDLUbirOiDe9hUDgw83CQ" id="117">
-      <title>Maurizio Bragagnolo - YouTube</title>
-    </bookmark>
-  </folder>
-  <folder id="30">
-    <title>French</title>
-    <bookmark href="https://preply.com/it/blog/coniugazione-verbi-francese/" id="118">
-      <title>Coniugazione dei verbi in francese (+guida)</title>
-    </bookmark>
-    <bookmark href="https://www.coniugazione.it/francese/" id="119">
-      <title>Coniugazione verbi francesi - coniugazione francese</title>
-    </bookmark>
-    <bookmark href="https://www.italki.com/en/i/reft/AAABf6a/EccDHA/french?hl=en&amp;utm_medium=share_teacher&amp;utm_source=copylink_share" id="120">
-      <title>Let’s learn a language on italki</title>
-    </bookmark>
-  </folder>
-  <folder id="31">
-    <title>English</title>
-    <bookmark href="https://preply.com/it/imparare/inglese/speaking" id="121">
-      <title>Parlare inglese (speaking) - Impara l&apos;inglese online con Preply</title>
-    </bookmark>
-  </folder>
-  <folder id="32">
-    <title>Trading</title>
-    <bookmark href="https://www.interactivebrokers.com/campus/traders-academy/beginner-trading/" id="122">
-      <title>Beginner Level | IBKR Campus</title>
-    </bookmark>
-    <bookmark href="https://www.bing.com/videos/riverview/relatedvideo?q=interactive+brokers+training&amp;mid=902CB3EAF8898B945BE7902CB3EAF8898B945BE7&amp;FORM=VIRE" id="123">
-      <title>Bing Videos</title>
-    </bookmark>
-    <bookmark href="https://www.bing.com/videos/riverview/relatedvideo?q=interactive%20brokers%20training&amp;mid=841672E48893E4F77460841672E48893E4F77460&amp;ajaxhist=0" id="124">
-      <title>Bing Videos</title>
-    </bookmark>
-    <bookmark href="https://www.interactivebrokers.eu/campus/webinar-categories/webinars-aired/" id="125">
-      <title>Webinars Aired | IBKR Campus</title>
-    </bookmark>
-    <bookmark href="https://www.coursera.org/learn/equities-fundamentals" id="126">
-      <title>Fundamentals of Equities | Coursera</title>
-    </bookmark>
-    <bookmark href="https://www.investopedia.com/markets-news-4427704" id="127">
-      <title>Markets News</title>
-    </bookmark>
   </folder>
 </folder>
 <folder id="5">
