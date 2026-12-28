@@ -1686,12 +1686,6 @@
     <title>Investments</title>
     <folder id="128">
       <title>Review</title>
-      <bookmark href="https://www.tradingview.com/" id="280">
-        <title>Free Stock Charts, Stock Quotes and Trade Ideas — TradingView</title>
-      </bookmark>
-      <bookmark href="https://www.forexlive.com/" id="281">
-        <title>Forexlive | Forex News, Technical Analysis &amp; Trading Tools</title>
-      </bookmark>
     </folder>
     <folder id="129">
       <title>Blogs</title>
@@ -1713,6 +1707,12 @@
     </bookmark>
     <bookmark href="https://www.marketedge.com/" id="279">
       <title>MarketEdge - Find the right stock at the right time using finished technical analysis.</title>
+    </bookmark>
+    <bookmark href="https://www.forexlive.com/" id="281">
+      <title>Forexlive | Forex News, Technical Analysis &amp; Trading Tools</title>
+    </bookmark>
+    <bookmark href="https://www.tradingview.com/" id="280">
+      <title>Free Stock Charts, Stock Quotes and Trade Ideas — TradingView</title>
     </bookmark>
   </folder>
   <folder id="35">
