@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :685: for Floccus bookmark sync browser extension -->
+<!--- highestId :686: for Floccus bookmark sync browser extension -->
 
 <folder id="1">
   <title>Backlog</title>
@@ -101,6 +101,9 @@
       <title>Explore | Stanford Online</title>
     </bookmark>
   </folder>
+  <bookmark href="https://asset.somfy.com/Document/fb4c8c46-17bb-4076-841e-dcc40dc2a0b2_1810802_Ricevitore_Soliris_MOD_VAR_Slim_RTS_IM_IT10.pdf" id="686">
+    <title>5053520B Soliris ModVar Slim Receiver RTS_20100319 .indd</title>
+  </bookmark>
 </folder>
 <folder id="2">
   <title>Tools</title>
